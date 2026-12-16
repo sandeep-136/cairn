@@ -8,7 +8,7 @@ const DB_NAME = "cairn";
 const DB_VERSION = 1;
 
 const state = {
-  feed: null,
+  feed: [],
   meta: null,
   topics: [],
   digest: null,

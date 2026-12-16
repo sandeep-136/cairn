@@ -2,7 +2,7 @@
    Shell: cache first, refreshed on activate.
    API: network first, falling back to the last good copy, so the feed opens offline. */
 
-const VERSION = "cairn-v1";
+const VERSION = "cairn-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {

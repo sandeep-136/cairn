@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cairn — a reading feed for AI/ML papers</title>
+<meta name="description" content="A daily ranked feed of new machine-learning papers, with saved papers and notes kept on your device.">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l4 6h-2.4l4 6H6.4l4-6H8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3.5 19.5h17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span>Cairn</span>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/today" data-route="today">Today</a>
+    <a href="#/saved" data-route="saved">Saved <span class="count" id="saved-count" hidden>0</span></a>
+    <a href="#/digest" data-route="digest">Digest</a>
+  </nav>
+</header>
+
+<div class="offline" id="offline" hidden>Offline — showing the last data this device cached.</div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>Cairn ranks new work from <a href="https://openalex.org" rel="noopener">OpenAlex</a>. The pipeline runs once a day; saved papers and notes stay in this browser.</p>
+  <p class="meta" id="foot-meta"></p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

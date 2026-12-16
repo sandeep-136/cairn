@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-16T10:10:14+00:00",
+  "totals": {
+    "items": 45,
+    "new": 45,
+    "topics": 4
+  },
+  "per_topic": [
+    {
+      "id": "rag",
+      "label": "Retrieval-augmented generation",
+      "count": 8,
+      "new_count": 8,
+      "top": [
+        {
+          "id": "W7252396127",
+          "title": "Emotional Cause Analysis Research Based on Retrieval-augmented Generation and In-context Learning Strategy",
+          "score": 0.669
+        },
+        {
+          "id": "W7252398724",
+          "title": "Resource-aware retrieval-augmented technical knowledge access for smart manufacturing: quality-latency trade-offs and configuration search on a full-factorial benchmark",
+          "score": 0.669
+        },
+        {
+          "id": "W7252411663",
+          "title": "HYPERION: Confidence-Aware Denoising and Retrieval-Augmented Reasoning over LLM-Generated Biomedical Knowledge Graphs",
+          "score": 0.669
+        }
+      ]
+    },
+    {
+      "id": "tokenisation",
+      "label": "Tokenisation",
+      "count": 3,
+      "new_count": 3,
+      "top": [
+        {
+          "id": "W7252183774",
+          "title": "AdaA-L: Layer-wise Adaptive Attention Scaling in Low-resource Neural Machine Translation",
+          "score": 0.64
+        },
+        {
+          "id": "W7250208410",
+          "title": "Addressing Linguistic Divergences using Adapter-Augmented Transformer Models for Low-Resource Indian Language Translation",
+          "score": 0.543
+        },
+        {
+          "id": "W7251523302",
+          "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+          "score": 0.543
+        }
+      ]
+    },
+    {
+      "id": "calibration",
+      "label": "Calibration and uncertainty",
+      "count": 21,
+      "new_count": 21,
+      "top": [
+        {
+          "id": "W7140326009",
+          "title": "Agent-driven discovery of a competitive weak lensing inference pipeline",
+          "score": 0.806
+        },
+        {
+          "id": "W7252392088",
+          "title": "An AI-Driven Digital Twin Framework Integrating Multi-Domain Manufacturing, Operational, and Environmental Data through Physics-Informed Machine Learning (PIML) for Corrosion Prognostics and Remaining Useful Life (RUL) Estimation of Solar Photovoltaic Mou",
+          "score": 0.669
+        },
+        {
+          "id": "W7252407729",
+          "title": "Artificial Intelligence in HIV Service Delivery in Sub-Saharan Africa: A Systematic Review and Meta-analysis",
+          "score": 0.669
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation and benchmarks",
+      "count": 16,
+      "new_count": 16,
+      "top": [
+        {
+          "id": "W7129480583",
+          "title": "LeafNet and LeafBench: A large-scale image–text dataset and a visual question answering benchmark for plant disease recognition with vision–language models",
+          "score": 0.894
+        },
+        {
+          "id": "W7125500968",
+          "title": "Large Language Model–Based Information Extraction From Medical Documents: Benchmark Study",
+          "score": 0.817
+        },
+        {
+          "id": "W7163700140",
+          "title": "WDE: Weighted Deep Ensemble with Efficient Local Attention for Customer Churn Classification",
+          "score": 0.722
+        }
+      ]
+    }
+  ]
+}

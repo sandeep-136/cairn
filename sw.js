@@ -2,7 +2,7 @@
    Shell: cache first, refreshed on activate.
    API: network first, falling back to the last good copy, so the feed opens offline. */
 
-const VERSION = "cairn-v2";
+const VERSION = "cairn-v3";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
@@ -36,11 +36,16 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // Shell: serve the cached copy straight away, then refresh it in the background,
+  // so a deploy reaches people on their next visit without a cache-version bump.
   event.respondWith(
-    caches.match(request).then((hit) => hit || fetch(request).then((response) => {
-      const copy = response.clone();
-      caches.open(VERSION).then((cache) => cache.put(request, copy));
-      return response;
-    }))
+    caches.match(request).then((hit) => {
+      const network = fetch(request).then((response) => {
+        const copy = response.clone();
+        caches.open(VERSION).then((cache) => cache.put(request, copy));
+        return response;
+      }).catch(() => hit);
+      return hit || network;
+    })
   );
 });

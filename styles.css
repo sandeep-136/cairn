@@ -142,6 +142,8 @@ textarea {
 @media (min-width: 620px) {
   .controls { grid-template-columns: 1fr; }
   .list { gap: 14px; }
+  /* wide enough to show every topic at once, so the row wraps instead of scrolling */
+  .chips { flex-wrap: wrap; overflow: visible; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }

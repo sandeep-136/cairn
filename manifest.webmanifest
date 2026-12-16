@@ -1,0 +1,13 @@
+{
+  "name": "Cairn — reading feed",
+  "short_name": "Cairn",
+  "description": "A daily ranked feed of new machine-learning papers, with saved papers and notes kept on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f2",
+  "theme_color": "#fbf7f2",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

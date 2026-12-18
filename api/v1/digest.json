@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-16T10:37:15+00:00",
+  "generated_at": "2026-12-18T08:43:43+00:00",
   "totals": {
-    "items": 45,
-    "new": 45,
+    "items": 44,
+    "new": 37,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 8,
-      "new_count": 8,
+      "count": 7,
+      "new_count": 4,
       "top": [
         {
-          "id": "W7252396127",
-          "title": "Emotional Cause Analysis Research Based on Retrieval-augmented Generation and In-context Learning Strategy",
-          "score": 0.669
+          "id": "W7124798618",
+          "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
+          "score": 0.856
         },
         {
-          "id": "W7252398724",
-          "title": "Resource-aware retrieval-augmented technical knowledge access for smart manufacturing: quality-latency trade-offs and configuration search on a full-factorial benchmark",
-          "score": 0.669
+          "id": "W7252561952",
+          "title": "The Effect of Numerical Accuracy Reduction on Retrieval Performance in Small Embedding Models: A Study on mdbr-leaf-ir",
+          "score": 0.64
         },
         {
-          "id": "W7252411663",
-          "title": "HYPERION: Confidence-Aware Denoising and Retrieval-Augmented Reasoning over LLM-Generated Biomedical Knowledge Graphs",
-          "score": 0.669
+          "id": "W7252567502",
+          "title": "Integrating Multi-Modal Data with Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) for Clinical Decision Support",
+          "score": 0.64
         }
       ]
     },
@@ -33,68 +33,68 @@
       "id": "tokenisation",
       "label": "Tokenisation",
       "count": 3,
-      "new_count": 3,
+      "new_count": 0,
       "top": [
         {
           "id": "W7252183774",
           "title": "AdaA-L: Layer-wise Adaptive Attention Scaling in Low-resource Neural Machine Translation",
-          "score": 0.64
+          "score": 0.588
         },
         {
           "id": "W7250208410",
           "title": "Addressing Linguistic Divergences using Adapter-Augmented Transformer Models for Low-Resource Indian Language Translation",
-          "score": 0.543
+          "score": 0.504
         },
         {
           "id": "W7251523302",
           "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
-          "score": 0.543
+          "score": 0.504
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 21,
-      "new_count": 21,
+      "count": 18,
+      "new_count": 18,
       "top": [
         {
-          "id": "W7140326009",
-          "title": "Agent-driven discovery of a competitive weak lensing inference pipeline",
-          "score": 0.806
+          "id": "W4406179014",
+          "title": "From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence",
+          "score": 0.878
         },
         {
-          "id": "W7252392088",
-          "title": "An AI-Driven Digital Twin Framework Integrating Multi-Domain Manufacturing, Operational, and Environmental Data through Physics-Informed Machine Learning (PIML) for Corrosion Prognostics and Remaining Useful Life (RUL) Estimation of Solar Photovoltaic Mou",
-          "score": 0.669
+          "id": "W7124798618",
+          "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
+          "score": 0.856
         },
         {
-          "id": "W7252407729",
-          "title": "Artificial Intelligence in HIV Service Delivery in Sub-Saharan Africa: A Systematic Review and Meta-analysis",
-          "score": 0.669
+          "id": "W7160188237",
+          "title": "Bayesian Calibration of Condition‐Aware Enzyme Kinetic Priors Yields Patient‐Specific Effective Tumor Kinetics",
+          "score": 0.64
         }
       ]
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 16,
-      "new_count": 16,
+      "count": 18,
+      "new_count": 17,
       "top": [
         {
-          "id": "W7129480583",
-          "title": "LeafNet and LeafBench: A large-scale image–text dataset and a visual question answering benchmark for plant disease recognition with vision–language models",
-          "score": 0.894
+          "id": "W7117981194",
+          "title": "Cumulative agentic skill creation through autonomous development and evolution",
+          "score": 0.94
         },
         {
-          "id": "W7125500968",
-          "title": "Large Language Model–Based Information Extraction From Medical Documents: Benchmark Study",
-          "score": 0.817
+          "id": "W4406179014",
+          "title": "From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence",
+          "score": 0.878
         },
         {
-          "id": "W7163700140",
-          "title": "WDE: Weighted Deep Ensemble with Efficient Local Attention for Customer Churn Classification",
-          "score": 0.722
+          "id": "W7148701369",
+          "title": "A Comprehensive Evaluation of Parameter-Efficient Fine-Tuning on Code Smell Detection",
+          "score": 0.841
         }
       ]
     }

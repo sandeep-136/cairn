@@ -1,100 +1,95 @@
 {
-  "generated_at": "2026-12-18T08:43:43+00:00",
+  "generated_at": "2026-12-19T08:31:13+00:00",
   "totals": {
-    "items": 44,
-    "new": 37,
+    "items": 40,
+    "new": 31,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 7,
-      "new_count": 4,
+      "count": 5,
+      "new_count": 1,
       "top": [
         {
           "id": "W7124798618",
           "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
-          "score": 0.856
+          "score": 0.829
+        },
+        {
+          "id": "W7252703025",
+          "title": "Does meta-prompting with RAG improve vulnerability-pattern injection in python? an empirical study",
+          "score": 0.64
         },
         {
           "id": "W7252561952",
           "title": "The Effect of Numerical Accuracy Reduction on Retrieval Performance in Small Embedding Models: A Study on mdbr-leaf-ir",
-          "score": 0.64
-        },
-        {
-          "id": "W7252567502",
-          "title": "Integrating Multi-Modal Data with Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) for Clinical Decision Support",
-          "score": 0.64
+          "score": 0.613
         }
       ]
     },
     {
       "id": "tokenisation",
       "label": "Tokenisation",
-      "count": 3,
+      "count": 2,
       "new_count": 0,
       "top": [
         {
           "id": "W7252183774",
           "title": "AdaA-L: Layer-wise Adaptive Attention Scaling in Low-resource Neural Machine Translation",
-          "score": 0.588
+          "score": 0.565
         },
         {
           "id": "W7250208410",
           "title": "Addressing Linguistic Divergences using Adapter-Augmented Transformer Models for Low-Resource Indian Language Translation",
-          "score": 0.504
-        },
-        {
-          "id": "W7251523302",
-          "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
-          "score": 0.504
+          "score": 0.487
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 18,
-      "new_count": 18,
+      "count": 14,
+      "new_count": 11,
       "top": [
         {
           "id": "W4406179014",
           "title": "From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence",
-          "score": 0.878
+          "score": 0.913
         },
         {
           "id": "W7124798618",
           "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
-          "score": 0.856
+          "score": 0.829
         },
         {
-          "id": "W7160188237",
-          "title": "Bayesian Calibration of Condition‐Aware Enzyme Kinetic Priors Yields Patient‐Specific Effective Tumor Kinetics",
-          "score": 0.64
+          "id": "W7250373117",
+          "title": "GlycINN: Stellar population inference from optical spectra with conditional invertible neural networks",
+          "score": 0.669
         }
       ]
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 18,
-      "new_count": 17,
+      "count": 20,
+      "new_count": 19,
       "top": [
         {
-          "id": "W7117981194",
-          "title": "Cumulative agentic skill creation through autonomous development and evolution",
+          "id": "W4392271976",
+          "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
           "score": 0.94
         },
         {
-          "id": "W4406179014",
-          "title": "From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence",
-          "score": 0.878
+          "id": "W4415345265",
+          "title": "Transformer with Koopman-Enhanced Graph Convolutional Network for Spatiotemporal Systems: Applications to Cardiac Electrodynamics Forecasting",
+          "score": 0.777
         },
         {
-          "id": "W7148701369",
-          "title": "A Comprehensive Evaluation of Parameter-Efficient Fine-Tuning on Code Smell Detection",
-          "score": 0.841
+          "id": "W7130536286",
+          "title": "KD4MT: A Survey of Knowledge Distillation for Machine Translation",
+          "score": 0.753
         }
       ]
     }

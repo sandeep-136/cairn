@@ -4,25 +4,25 @@
       "id": "rag",
       "label": "Retrieval-augmented generation",
       "query": "retrieval augmented generation",
-      "count": 7
+      "count": 5
     },
     {
       "id": "tokenisation",
       "label": "Tokenisation",
       "query": "subword tokenization",
-      "count": 3
+      "count": 2
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
       "query": "model calibration uncertainty",
-      "count": 18
+      "count": 14
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
       "query": "language model evaluation benchmark",
-      "count": 18
+      "count": 20
     }
   ]
 }

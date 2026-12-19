@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T08:43:43+00:00",
+  "generated_at": "2026-12-19T08:31:13+00:00",
   "source": "OpenAlex",
   "source_url": "https://api.openalex.org/works",
   "window_days": 21,
   "pipeline_version": "1.0.0",
   "counts": {
-    "items": 44,
-    "new": 37
+    "items": 40,
+    "new": 31
   },
   "errors": []
 }

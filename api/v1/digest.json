@@ -1,95 +1,100 @@
 {
-  "generated_at": "2026-12-19T08:31:13+00:00",
+  "generated_at": "2026-12-20T08:43:33+00:00",
   "totals": {
-    "items": 40,
-    "new": 31,
+    "items": 56,
+    "new": 51,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 5,
-      "new_count": 1,
+      "count": 16,
+      "new_count": 16,
       "top": [
         {
-          "id": "W7124798618",
-          "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
-          "score": 0.829
+          "id": "W7252984912",
+          "title": "Reproducibility dataset for: A Reproductive-Medicine Chinese Question-Answering Chatbot Built on Graph Retrieval-Augmented Generation with Locally Deployed Open-Source Large Language Models: System Construction and Evaluation",
+          "score": 0.669
         },
         {
-          "id": "W7252703025",
-          "title": "Does meta-prompting with RAG improve vulnerability-pattern injection in python? an empirical study",
-          "score": 0.64
+          "id": "W7252999860",
+          "title": "CoFaithfulQA: Natural RAG Knowledge Conflicts Benchmark & ParamMute Verified Result Tables",
+          "score": 0.669
         },
         {
-          "id": "W7252561952",
-          "title": "The Effect of Numerical Accuracy Reduction on Retrieval Performance in Small Embedding Models: A Study on mdbr-leaf-ir",
-          "score": 0.613
+          "id": "W7253016678",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "score": 0.669
         }
       ]
     },
     {
       "id": "tokenisation",
       "label": "Tokenisation",
-      "count": 2,
-      "new_count": 0,
+      "count": 3,
+      "new_count": 1,
       "top": [
+        {
+          "id": "W7252845923",
+          "title": "How Language Models Work: A Multi-Register Investigation",
+          "score": 0.64
+        },
         {
           "id": "W7252183774",
           "title": "AdaA-L: Layer-wise Adaptive Attention Scaling in Low-resource Neural Machine Translation",
-          "score": 0.565
+          "score": 0.543
         },
         {
           "id": "W7250208410",
           "title": "Addressing Linguistic Divergences using Adapter-Augmented Transformer Models for Low-Resource Indian Language Translation",
-          "score": 0.487
+          "score": 0.47
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 14,
-      "new_count": 11,
+      "count": 19,
+      "new_count": 18,
       "top": [
         {
-          "id": "W4406179014",
-          "title": "From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence",
-          "score": 0.913
+          "id": "W7252908762",
+          "title": "Adaptive AI Methods for Customer Retention: Applications in the Telecommunications Industry of Kazakhstan",
+          "score": 0.7
         },
         {
-          "id": "W7124798618",
-          "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
-          "score": 0.829
+          "id": "W7134840998",
+          "title": "Tree-based predictive models for noisy input data",
+          "score": 0.693
         },
         {
-          "id": "W7250373117",
-          "title": "GlycINN: Stellar population inference from optical spectra with conditional invertible neural networks",
-          "score": 0.669
+          "id": "W7204996270",
+          "title": "BQEB FoundationBench: A Reproducibility-First Benchmark Framework for Foundation Models in Energy Forecasting",
+          "score": 0.683
         }
       ]
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 20,
-      "new_count": 19,
+      "count": 23,
+      "new_count": 21,
       "top": [
-        {
-          "id": "W4392271976",
-          "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
-          "score": 0.94
-        },
-        {
-          "id": "W4415345265",
-          "title": "Transformer with Koopman-Enhanced Graph Convolutional Network for Spatiotemporal Systems: Applications to Cardiac Electrodynamics Forecasting",
-          "score": 0.777
-        },
         {
           "id": "W7130536286",
           "title": "KD4MT: A Survey of Knowledge Distillation for Machine Translation",
-          "score": 0.753
+          "score": 0.724
+        },
+        {
+          "id": "W7157203628",
+          "title": "COMO: closed-loop optical molecule recognition with minimum risk training",
+          "score": 0.722
+        },
+        {
+          "id": "W7170459418",
+          "title": "Toward Generalizable Cognitive Impairment Detection with Speech-Based Multimodal Large Language Models",
+          "score": 0.722
         }
       ]
     }

@@ -1,100 +1,100 @@
 {
-  "generated_at": "2026-12-21T09:36:33+00:00",
+  "generated_at": "2026-12-22T09:30:14+00:00",
   "totals": {
-    "items": 56,
-    "new": 0,
+    "items": 50,
+    "new": 41,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 16,
-      "new_count": 0,
+      "count": 12,
+      "new_count": 5,
       "top": [
         {
-          "id": "W7252984912",
-          "title": "Reproducibility dataset for: A Reproductive-Medicine Chinese Question-Answering Chatbot Built on Graph Retrieval-Augmented Generation with Locally Deployed Open-Source Large Language Models: System Construction and Evaluation",
-          "score": 0.64
+          "id": "W7253031195",
+          "title": "Assuring Large Language Model Outputs: Consistency, Accuracy, Source Validity and Information Integrity",
+          "score": 0.75
         },
         {
-          "id": "W7252999860",
-          "title": "CoFaithfulQA: Natural RAG Knowledge Conflicts Benchmark & ParamMute Verified Result Tables",
-          "score": 0.64
+          "id": "W7253875977",
+          "title": "CCT-RAG: Budget-constrained multi-granularity context selection based on a chunk-component tree",
+          "score": 0.669
         },
         {
-          "id": "W7253016678",
-          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
-          "score": 0.64
+          "id": "W7253921356",
+          "title": "Reading Official Statistics with AI: Comparing RAG and Long-Context LLMs on TURKSTAT Reports — Benchmark Dataset and Execution Notebooks",
+          "score": 0.669
         }
       ]
     },
     {
       "id": "tokenisation",
       "label": "Tokenisation",
-      "count": 3,
-      "new_count": 0,
+      "count": 4,
+      "new_count": 2,
       "top": [
         {
-          "id": "W7252845923",
-          "title": "How Language Models Work: A Multi-Register Investigation",
+          "id": "W7253877714",
+          "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
           "score": 0.613
         },
         {
-          "id": "W7252183774",
-          "title": "AdaA-L: Layer-wise Adaptive Attention Scaling in Low-resource Neural Machine Translation",
-          "score": 0.523
+          "id": "W7252845923",
+          "title": "How Language Models Work: A Multi-Register Investigation",
+          "score": 0.588
         },
         {
-          "id": "W7250208410",
-          "title": "Addressing Linguistic Divergences using Adapter-Augmented Transformer Models for Low-Resource Indian Language Translation",
-          "score": 0.455
+          "id": "W7253503567",
+          "title": "An Integrated RoBERTa–CNN–Attention Framework for Adverse Drug Reaction Classification",
+          "score": 0.523
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 19,
-      "new_count": 0,
+      "count": 20,
+      "new_count": 20,
       "top": [
         {
-          "id": "W7252908762",
-          "title": "Adaptive AI Methods for Customer Retention: Applications in the Telecommunications Industry of Kazakhstan",
+          "id": "W7253900429",
+          "title": "Knowledge-Enhanced Large Language Model for Fault Diagnosis and Maintenance Decision Optimization in Unmanned Equipment Operations",
           "score": 0.669
         },
         {
-          "id": "W7134840998",
-          "title": "Tree-based predictive models for noisy input data",
-          "score": 0.666
+          "id": "W7203953821",
+          "title": "Physics-Based versus Data-Driven Classification of Single-Photon Quantum Emitters from Sparse Autocorrelation Data",
+          "score": 0.669
         },
         {
-          "id": "W7204996270",
-          "title": "BQEB FoundationBench: A Reproducibility-First Benchmark Framework for Foundation Models in Energy Forecasting",
-          "score": 0.656
+          "id": "W7204969538",
+          "title": "Digital mapping of soil pH using multiple machine learning algorithms in Ahilyanagar District, Maharashtra, India",
+          "score": 0.669
         }
       ]
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 23,
-      "new_count": 0,
+      "count": 15,
+      "new_count": 15,
       "top": [
         {
-          "id": "W7130536286",
-          "title": "KD4MT: A Survey of Knowledge Distillation for Machine Translation",
-          "score": 0.697
+          "id": "W7160520707",
+          "title": "Not All Language Models Are Generative: A Methods Primer on Encoder Models in Social Work Research",
+          "score": 0.722
         },
         {
-          "id": "W7157203628",
-          "title": "COMO: closed-loop optical molecule recognition with minimum risk training",
-          "score": 0.693
+          "id": "W7214913348",
+          "title": "MoTIF-X: a multimodal tokenized framework for interpretable and extensible molecular representation learning",
+          "score": 0.669
         },
         {
-          "id": "W7170459418",
-          "title": "Toward Generalizable Cognitive Impairment Detection with Speech-Based Multimodal Large Language Models",
-          "score": 0.693
+          "id": "W7253122782",
+          "title": "A Smaller Winner Is Not a Lost Capability: What Subtask-Level Inverse Scaling in Vision-Language Models Establishes, Why Replay Noise, Below-Chance Answer Mappings and Shared Language Backbones Account for Much of It, and the Controls That Would Make It a Property of Scale",
+          "score": 0.669
         }
       ]
     }

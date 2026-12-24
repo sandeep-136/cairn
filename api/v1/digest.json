@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-22T09:30:14+00:00",
+  "generated_at": "2026-12-24T09:17:13+00:00",
   "totals": {
-    "items": 50,
-    "new": 41,
+    "items": 42,
+    "new": 39,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 12,
+      "count": 6,
       "new_count": 5,
       "top": [
         {
-          "id": "W7253031195",
-          "title": "Assuring Large Language Model Outputs: Consistency, Accuracy, Source Validity and Information Integrity",
-          "score": 0.75
+          "id": "W7254181110",
+          "title": "Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics",
+          "score": 0.7
         },
         {
-          "id": "W7253875977",
-          "title": "CCT-RAG: Budget-constrained multi-granularity context selection based on a chunk-component tree",
-          "score": 0.669
+          "id": "W7205002881",
+          "title": "Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning",
+          "score": 0.693
         },
         {
-          "id": "W7253921356",
-          "title": "Reading Official Statistics with AI: Comparing RAG and Long-Context LLMs on TURKSTAT Reports — Benchmark Dataset and Execution Notebooks",
+          "id": "W7254219218",
+          "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
           "score": 0.669
         }
       ]
@@ -32,45 +32,40 @@
     {
       "id": "tokenisation",
       "label": "Tokenisation",
-      "count": 4,
-      "new_count": 2,
+      "count": 2,
+      "new_count": 0,
       "top": [
         {
           "id": "W7253877714",
           "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
-          "score": 0.613
+          "score": 0.565
         },
         {
           "id": "W7252845923",
           "title": "How Language Models Work: A Multi-Register Investigation",
-          "score": 0.588
-        },
-        {
-          "id": "W7253503567",
-          "title": "An Integrated RoBERTa–CNN–Attention Framework for Adverse Drug Reaction Classification",
-          "score": 0.523
+          "score": 0.543
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 20,
-      "new_count": 20,
+      "count": 13,
+      "new_count": 13,
       "top": [
         {
-          "id": "W7253900429",
-          "title": "Knowledge-Enhanced Large Language Model for Fault Diagnosis and Maintenance Decision Optimization in Unmanned Equipment Operations",
+          "id": "W7254208999",
+          "title": "When Do Brain Foundation Models Add Value to Learner Modelling? Separating Stimulus Decodability from Incremental Predictive Validity",
           "score": 0.669
         },
         {
-          "id": "W7203953821",
-          "title": "Physics-Based versus Data-Driven Classification of Single-Photon Quantum Emitters from Sparse Autocorrelation Data",
+          "id": "W7162776348",
+          "title": "Probabilistic adjustment of seasonal forecasts using cVAE with a non-parametric decoder: A case study of Arctic sea ice predictions",
           "score": 0.669
         },
         {
-          "id": "W7204969538",
-          "title": "Digital mapping of soil pH using multiple machine learning algorithms in Ahilyanagar District, Maharashtra, India",
+          "id": "W7254147878",
+          "title": "Artificial Intelligence for Visual Inspection and Identification of Pharmaceutical Solid Dosage Forms: A Systematic Review",
           "score": 0.669
         }
       ]
@@ -78,22 +73,22 @@
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 15,
-      "new_count": 15,
+      "count": 23,
+      "new_count": 23,
       "top": [
         {
-          "id": "W7160520707",
-          "title": "Not All Language Models Are Generative: A Methods Primer on Encoder Models in Social Work Research",
-          "score": 0.722
-        },
-        {
-          "id": "W7214913348",
-          "title": "MoTIF-X: a multimodal tokenized framework for interpretable and extensible molecular representation learning",
+          "id": "W7254169053",
+          "title": "Token Efficient Multiagent Orchestration for AI Assisted Medication Recommendation Using Simulation Based Evaluation",
           "score": 0.669
         },
         {
-          "id": "W7253122782",
-          "title": "A Smaller Winner Is Not a Lost Capability: What Subtask-Level Inverse Scaling in Vision-Language Models Establishes, Why Replay Noise, Below-Chance Answer Mappings and Shared Language Backbones Account for Much of It, and the Controls That Would Make It a Property of Scale",
+          "id": "W7254159160",
+          "title": "A perspective on the impact of artificial intelligence on modeling and simulation for medical devices",
+          "score": 0.669
+        },
+        {
+          "id": "W7252713859",
+          "title": "Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models",
           "score": 0.669
         }
       ]

@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-24T09:17:13+00:00",
+  "generated_at": "2026-12-26T09:00:18+00:00",
   "totals": {
-    "items": 42,
-    "new": 39,
+    "items": 44,
+    "new": 41,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 6,
-      "new_count": 5,
+      "count": 9,
+      "new_count": 8,
       "top": [
         {
-          "id": "W7254181110",
-          "title": "Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics",
-          "score": 0.7
+          "id": "W7165567351",
+          "title": "From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models",
+          "score": 0.669
         },
         {
-          "id": "W7205002881",
-          "title": "Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning",
-          "score": 0.693
+          "id": "W7254172875",
+          "title": "Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence",
+          "score": 0.669
         },
         {
-          "id": "W7254219218",
-          "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+          "id": "W7254462934",
+          "title": "Wenli: a domain-specific large language model for production question answering, genomic research, and industrial analysis in pear agriculture",
           "score": 0.669
         }
       ]
@@ -38,34 +38,34 @@
         {
           "id": "W7253877714",
           "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
-          "score": 0.565
+          "score": 0.523
         },
         {
           "id": "W7252845923",
           "title": "How Language Models Work: A Multi-Register Investigation",
-          "score": 0.543
+          "score": 0.504
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 13,
-      "new_count": 13,
+      "count": 19,
+      "new_count": 19,
       "top": [
         {
-          "id": "W7254208999",
-          "title": "When Do Brain Foundation Models Add Value to Learner Modelling? Separating Stimulus Decodability from Incremental Predictive Validity",
-          "score": 0.669
+          "id": "W4417424179",
+          "title": "Boosted Enhanced Quantile Regression Neural Networks with Spatiotemporal Permutation Entropy for Complex System Prognostics",
+          "score": 0.693
         },
         {
-          "id": "W7162776348",
-          "title": "Probabilistic adjustment of seasonal forecasts using cVAE with a non-parametric decoder: A case study of Arctic sea ice predictions",
-          "score": 0.669
+          "id": "W7160263054",
+          "title": "Multi‐Fidelity Surrogates for Mechanics of Composites: From Co‐Kriging to Multi‐Fidelity Neural Networks",
+          "score": 0.693
         },
         {
-          "id": "W7254147878",
-          "title": "Artificial Intelligence for Visual Inspection and Identification of Pharmaceutical Solid Dosage Forms: A Systematic Review",
+          "id": "W7254432734",
+          "title": "ARTIFICIAL INTELLIGENCE AS A COMPUTATIONAL PARADIGM FOR FUNDAMENTAL SCIENCE",
           "score": 0.669
         }
       ]
@@ -73,22 +73,22 @@
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 23,
-      "new_count": 23,
+      "count": 17,
+      "new_count": 17,
       "top": [
         {
-          "id": "W7254169053",
-          "title": "Token Efficient Multiagent Orchestration for AI Assisted Medication Recommendation Using Simulation Based Evaluation",
-          "score": 0.669
+          "id": "W7161032074",
+          "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
+          "score": 0.799
         },
         {
-          "id": "W7254159160",
-          "title": "A perspective on the impact of artificial intelligence on modeling and simulation for medical devices",
-          "score": 0.669
+          "id": "W7254659722",
+          "title": "How Accurate Are AI-Generated Definitions? A Corpus-based Evaluation of Concepts Derived from Environmental Multi-Word Terms",
+          "score": 0.722
         },
         {
-          "id": "W7252713859",
-          "title": "Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models",
+          "id": "W7165567351",
+          "title": "From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models",
           "score": 0.669
         }
       ]

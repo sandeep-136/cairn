@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-26T09:00:18+00:00",
+  "generated_at": "2026-12-27T09:23:27+00:00",
   "totals": {
-    "items": 44,
-    "new": 41,
+    "items": 50,
+    "new": 26,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 9,
-      "new_count": 8,
+      "count": 13,
+      "new_count": 4,
       "top": [
         {
-          "id": "W7165567351",
-          "title": "From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models",
+          "id": "W7254775668",
+          "title": "Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing",
           "score": 0.669
         },
         {
-          "id": "W7254172875",
-          "title": "Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence",
+          "id": "W7254781798",
+          "title": "A Systematic Evaluation of Hybrid Retrieval Strategies for Retrieval‐Augmented Medical Question Answering",
           "score": 0.669
         },
         {
-          "id": "W7254462934",
-          "title": "Wenli: a domain-specific large language model for production question answering, genomic research, and industrial analysis in pear agriculture",
+          "id": "W7254791473",
+          "title": "GxP-REA — Reverse-Engineering FDA Warning-Letter Findings to 21 CFR 211 Violations: a Parametric-vs-RAG Benchmark with Pin-or-Abstain Gating. Template: OSF Preregistration.",
           "score": 0.669
         }
       ]
@@ -38,34 +38,34 @@
         {
           "id": "W7253877714",
           "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
-          "score": 0.523
+          "score": 0.504
         },
         {
           "id": "W7252845923",
           "title": "How Language Models Work: A Multi-Register Investigation",
-          "score": 0.504
+          "score": 0.487
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 19,
-      "new_count": 19,
+      "count": 21,
+      "new_count": 12,
       "top": [
         {
-          "id": "W4417424179",
-          "title": "Boosted Enhanced Quantile Regression Neural Networks with Spatiotemporal Permutation Entropy for Complex System Prognostics",
-          "score": 0.693
+          "id": "W7254780228",
+          "title": "REMOTE SENSING AND MACHINE LEARNING FOR EARLY DETECTION OF CROP STRESS, PEST OUTBREAKS, AND YIELD LOSSES IN PAKISTAN'S AGRICULTURAL SYSTEMS",
+          "score": 0.669
         },
         {
-          "id": "W7160263054",
-          "title": "Multi‐Fidelity Surrogates for Mechanics of Composites: From Co‐Kriging to Multi‐Fidelity Neural Networks",
-          "score": 0.693
+          "id": "W7254783540",
+          "title": "Reliability-Aware Intrusion Detection Using Machine Learning: A Unified Framework for Integrating Calibration and Explainability",
+          "score": 0.669
         },
         {
-          "id": "W7254432734",
-          "title": "ARTIFICIAL INTELLIGENCE AS A COMPUTATIONAL PARADIGM FOR FUNDAMENTAL SCIENCE",
+          "id": "W7254788401",
+          "title": "PREreview of \"A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction\"",
           "score": 0.669
         }
       ]
@@ -73,23 +73,23 @@
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 17,
-      "new_count": 17,
+      "count": 21,
+      "new_count": 13,
       "top": [
         {
-          "id": "W7161032074",
-          "title": "Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation",
-          "score": 0.799
+          "id": "W4385645262",
+          "title": "A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",
+          "score": 0.969
         },
         {
-          "id": "W7254659722",
-          "title": "How Accurate Are AI-Generated Definitions? A Corpus-based Evaluation of Concepts Derived from Environmental Multi-Word Terms",
-          "score": 0.722
+          "id": "W7147583774",
+          "title": "SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents",
+          "score": 0.872
         },
         {
-          "id": "W7165567351",
-          "title": "From Guideline Benchmarks to Real-World Discrepancy Adjudication: Evaluating Retrieval-Augmented Large Language Models",
-          "score": 0.669
+          "id": "W7160930371",
+          "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
+          "score": 0.724
         }
       ]
     }

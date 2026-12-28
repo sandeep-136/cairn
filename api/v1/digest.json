@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-27T09:23:27+00:00",
+  "generated_at": "2026-12-28T10:19:07+00:00",
   "totals": {
-    "items": 50,
-    "new": 26,
+    "items": 47,
+    "new": 23,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 13,
-      "new_count": 4,
+      "count": 12,
+      "new_count": 1,
       "top": [
+        {
+          "id": "W7254853247",
+          "title": "AI-Native Content Management Systems: From Rules-Based Personalization to Predictive, Prescriptive, and Agentic Orchestration",
+          "score": 0.669
+        },
         {
           "id": "W7254775668",
           "title": "Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing",
-          "score": 0.669
+          "score": 0.64
         },
         {
           "id": "W7254781798",
           "title": "A Systematic Evaluation of Hybrid Retrieval Strategies for Retrieval‐Augmented Medical Question Answering",
-          "score": 0.669
-        },
-        {
-          "id": "W7254791473",
-          "title": "GxP-REA — Reverse-Engineering FDA Warning-Letter Findings to 21 CFR 211 Violations: a Parametric-vs-RAG Benchmark with Pin-or-Abstain Gating. Template: OSF Preregistration.",
-          "score": 0.669
+          "score": 0.64
         }
       ]
     },
@@ -38,34 +38,34 @@
         {
           "id": "W7253877714",
           "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
-          "score": 0.504
+          "score": 0.487
         },
         {
           "id": "W7252845923",
           "title": "How Language Models Work: A Multi-Register Investigation",
-          "score": 0.487
+          "score": 0.47
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 21,
-      "new_count": 12,
+      "count": 17,
+      "new_count": 11,
       "top": [
         {
-          "id": "W7254780228",
-          "title": "REMOTE SENSING AND MACHINE LEARNING FOR EARLY DETECTION OF CROP STRESS, PEST OUTBREAKS, AND YIELD LOSSES IN PAKISTAN'S AGRICULTURAL SYSTEMS",
+          "id": "W7254794991",
+          "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
           "score": 0.669
         },
         {
-          "id": "W7254783540",
-          "title": "Reliability-Aware Intrusion Detection Using Machine Learning: A Unified Framework for Integrating Calibration and Explainability",
+          "id": "W7254828635",
+          "title": "MindHealth Analytics",
           "score": 0.669
         },
         {
-          "id": "W7254788401",
-          "title": "PREreview of \"A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction\"",
+          "id": "W7254836246",
+          "title": "CNNs, GNNs, Transformers, and Hybrid Models for Uncertainty-Aware Skin Lesion Analysis: A Structured Review",
           "score": 0.669
         }
       ]
@@ -73,23 +73,23 @@
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 21,
-      "new_count": 13,
+      "count": 19,
+      "new_count": 11,
       "top": [
         {
           "id": "W4385645262",
           "title": "A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",
-          "score": 0.969
+          "score": 0.94
         },
         {
-          "id": "W7147583774",
-          "title": "SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents",
-          "score": 0.872
+          "id": "W7254781023",
+          "title": "Machine learning for pragmatic annotation: comparing supervised and pre-trained models in speech act tagging",
+          "score": 0.7
         },
         {
-          "id": "W7160930371",
-          "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
-          "score": 0.724
+          "id": "W7254840345",
+          "title": "Federated Mixture‐of‐Experts and Large Language Models for Medical AI: A Survey",
+          "score": 0.669
         }
       ]
     }

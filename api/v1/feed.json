@@ -36,43 +36,424 @@
         "benchmark",
         "llm"
       ],
-      "score": 0.969,
+      "score": 0.94,
+      "score_parts": {
+        "recency": 0.867,
+        "citations": 1.0,
+        "topic_fit": 1.0
+      },
+      "is_new": false,
+      "age_days": 2
+    },
+    {
+      "id": "W7254781023",
+      "title": "Machine learning for pragmatic annotation: comparing supervised and pre-trained models in speech act tagging",
+      "abstract": "This pilot study examines the extent to which annotations produced by two machine learning models, the LadderWeb supervised learning model and the pre-trained GPT-4o model, agree with an expert-developed benchmark, focusing on the speech act of backing out after accepting an invitation in Italian. LadderWeb, a web application built on the Apache OpenNLP library, was trained on an initial dataset of 800 examples, later expanded to 1,100. After each training iteration, its annotation agreement with the benchmark was evaluated. GPT-4o was prompted using a few-shot approach with either one or ten complete annotation demonstrations. The agreement with the benchmark was then compared across models. Both models showed varying degrees of agreement with the expert-developed benchmark, with higher agreement with additional task-specific training data for LadderWeb and additional in-context examples for GPT-4o, and generally higher agreement for GPT-4o than for LadderWeb. Beyond measuring annotation agreement, the study also qualitatively examines disagreements with the benchmark to identify recurring differences between the conditions. The findings highlight the potential of pre-trained large language models (LLMs) to support pragmatic corpus annotation. However, GPT-4o raises concerns regarding reproducibility and consistency, issues that were not observed with LadderWeb.",
+      "authors": [
+        "Nicola Brocca",
+        "Elena Nuzzo",
+        "Joseph Wang-Kathrein"
+      ],
+      "author_count": 3,
+      "venue": "Lodz Papers in Pragmatics",
+      "published": "2026-12-28",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.1515/lpp-2025-0028",
+      "url": "https://doi.org/10.1515/lpp-2025-0028",
+      "type": "article",
+      "concepts": [
+        "Benchmark (surveying)",
+        "Annotation",
+        "Artificial intelligence",
+        "Computer science",
+        "Machine learning",
+        "Natural language processing"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "language model"
+      ],
+      "score": 0.7,
+      "score_parts": {
+        "recency": 1.0,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 0
+    },
+    {
+      "id": "W7254853247",
+      "title": "AI-Native Content Management Systems: From Rules-Based Personalization to Predictive, Prescriptive, and Agentic Orchestration",
+      "abstract": "This technical white paper presents a closed-loop reference architecture for modernizing enterprise Content Management Systems (CMS) from manually authored, deterministic if–then personalization rules to an AI-native, composable content intelligence stack. As channels, audience micro-segments, and content variants scale, rules-based CMS platforms encounter combinatorial rule explosion, static audience boundaries, slow A/B testing cycles, and manual authoring bottlenecks. To address both decisioning and content operations, this paper details a six-stage architectural progression: Descriptive and Diagnostic Analytics: Component-level telemetry, semantic content taxonomies, unified consent-aware identity graphs, rule-conflict audits, content fatigue hazard curves, and causal attribution. Predictive Machine Learning: Offline/online feature stores, two-tower neural retrieval and GBDT ranking within sub-50 ms edge budgets, and contextual multi-armed bandits (LinUCB and Thompson Sampling) for continuous exploration and cold-start handling. Prescriptive Analytics: Conditional Average Treatment Effect (CATE) uplift modeling to target persuadable cohorts, constrained multi-slot allocation (frequency caps, diversity, legal eligibility), and Doubly Robust Offline Policy Evaluation (OPE). Generative AI: Retrieval-Augmented Generation (RAG) grounded in verified brand, product, and compliance corpora with strict JSON schema decoding and automated NLI, tone, and PII guardrails. Agentic AI and Intelligent Workflow Orchestration: A stateful multi-agent DAG architecture coordinating analytics, variant synthesis, policy-as-code compliance (OPA), and headless CMS API deployment with risk-tiered Human-in-the-Loop (HITL) controls and autonomous rollback. Real-World Case Study and Business Value: An end-to-end omnichannel digital banking CMS flow diagram, tiered latency budgets, a four-phase migration roadmap, and an illustrative enterprise business value and KPI framework.",
+      "authors": [
+        "Nithya Shanmugam"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25690400",
+      "url": "https://doi.org/10.5281/zenodo.25690400",
+      "type": "preprint",
+      "concepts": [
+        "Computer science",
+        "Personalization",
+        "JSON",
+        "Workflow",
+        "Web content",
+        "World Wide Web"
+      ],
+      "topics": [
+        "rag"
+      ],
+      "matched_terms": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ],
+      "score": 0.669,
       "score_parts": {
         "recency": 0.931,
-        "citations": 1.0,
+        "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
       "age_days": 1
     },
     {
-      "id": "W7147583774",
-      "title": "SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents",
-      "abstract": "Recent advances in large language models (LLMs) have enabled agentic systems to translate natural-language intent into executable scientific visualization (SciVis) tasks. Despite rapid progress, the community lacks a principled and reproducible benchmark for evaluating these emerging SciVis agents in realistic, multi-step analysis settings. We present SciVisAgentBench, a comprehensive and extensible benchmark for evaluating scientific data analysis and visualization agents. Our benchmark is grounded in a structured taxonomy spanning four dimensions: application domain, data type, complexity level, and visualization operation. It currently comprises 108 expert-crafted cases covering diverse SciVis scenarios. To enable reliable assessment, we introduce a multimodal outcome-centric evaluation pipeline that combines LLM-based judging with deterministic evaluators, including image-based metrics, code checkers, rule-based verifiers, and case-specific evaluators. We also conduct a validity study with 12 SciVis experts to examine the agreement between human and LLM judges. Using this framework, we evaluate representative SciVis agents and general-purpose coding agents to establish initial baselines and reveal capability gaps. SciVisAgentBench is designed as a living benchmark to support systematic comparison, diagnose failure modes, and drive progress in agentic SciVis.",
+      "id": "W7254794991",
+      "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
+      "abstract": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research Feed-forward 3D reconstruction models such as VGGT regress camera poses in a single pass and attach no uncertainty to them. An October 2026 study asked whether the frozen model nonetheless knows when its relative pose is wrong. On 903 deliberately difficult image pairs, a linear probe on VGGT's fused features predicted the model's pose failures on held-out categories at ROC-AUC 93.5 percent, against 79.7 for its per-pixel point-map confidence and 77.7 for a classifier trained on everything it outputs. The study concludes that VGGT knows more about its own failures than it reports. In this analysis the author reviews and synthesises published results to show that the measurement is sound and the conclusion runs together four claims, of which the evidence secures one. Failure is linearly decodable from the fused layers; that is established. That the features carry more than the model reports is true only against a weak baseline, since the confidence was trained as a per-pixel loss weight and never as a pose signal, and the output baseline omits the camera head's own iterative corrections, which with native confidence carried most of the ranking in a 2026 reliability adapter for the same model. That the signal belongs to this model rather than to the image pair is untested: VGGT and a second model agree on 81 percent of failure labels, so by the author's arithmetic about 72 percent of VGGT's failures are shared, and the short-baseline failures that a ScanNet-trained probe detects at 91.0 are ranked at 87.3 by the true camera baseline in four bins alone. That the model uses the signal is argued against by the study's own account, which has the camera head discarding it. The paper consolidates the measured values in a table and a figure, sets out a ladder of reliability signals, and states as an algorithm a cross-model, regime-stratified test whose passing would justify the word \"knows\".",
       "authors": [
-        "Kunpeng Ai",
-        "Haichao Miao",
-        "Kaiyuan Tang",
-        "Nathaniel Gorski",
-        "Jianxin Sun",
-        "Guoxi Liu",
-        "Helgi I. Ingólfsson",
-        "David Lenz"
+        "Pranay M. Mahendrakar"
       ],
-      "author_count": 16,
-      "venue": "IEEE Transactions on Visualization and Computer Graphics",
-      "published": "2026-12-25",
-      "cited_by": 20,
-      "doi": "https://doi.org/10.1109/tvcg.2026.3767835",
-      "url": "https://doi.org/10.1109/tvcg.2026.3767835",
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25671063",
+      "url": "https://doi.org/10.5281/zenodo.25671063",
+      "type": "preprint",
+      "concepts": [
+        "Classifier (UML)",
+        "Artificial intelligence",
+        "Computer science",
+        "Confidence interval",
+        "Algorithm",
+        "Computer vision"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "uncertainty",
+        "classifier"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254828635",
+      "title": "MindHealth Analytics",
+      "abstract": "MindHealth Analytics is a research software platform integrating explainable artificial intelligence (XAI), digital mental health analytics, longitudinal behavioral modeling, predictive analytics, and responsible AI evaluation. Key features: Explainable AI and counterfactual scenario analysis Digital mental health monitoring research Longitudinal behavioral and journal engagement analytics Multimodal survey, journal, and wearable signal analysis Machine learning model comparison and performance evaluation Prediction reliability, calibration, and uncertainty quantification Reproducible research benchmarks and analytical experiments Interactive browser-based research interface Structured research data exports and offline processing Research evaluation: 60 computational benchmark runs 4,320 held-out predictions 80 modality ablation records 300 scenario comparisons 34 successfully completed automated software tests MindHealth Analytics is designed for research and educational applications using synthetic longitudinal data, supporting explainable artificial intelligence, digital behavioral health research, health informatics, and reproducible predictive analytics.",
+      "authors": [
+        "Adib Hossain"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25694555",
+      "url": "https://doi.org/10.5281/zenodo.25694555",
+      "type": "software",
+      "concepts": [
+        "Computer science",
+        "Counterfactual thinking",
+        "Benchmark (surveying)",
+        "Analytics",
+        "Predictive analytics",
+        "Data science"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "prediction"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254836246",
+      "title": "CNNs, GNNs, Transformers, and Hybrid Models for Uncertainty-Aware Skin Lesion Analysis: A Structured Review",
+      "abstract": "A skin lesion classifier may be very accurate overall, but not be able to detect melanomas. Segmentation is another challenge as experts can have different opinions on where a lesion ends. In this structured review, the problems that deep learning research has addressed and the influence of the evaluation methods employed on the conclusions that can be drawn about the reliability of the models are discussed. Studies published between January 2023 and October 2026 were identified in Science Direct and Google Scholar, and 13 were selected for detailed comparison. We compared their datasets, their diagnostic classes, their model architectures, their fusion strategies and their evaluation protocols. Local appearance is represented by CNNs, relationships between regions or samples are represented by GNNs, and context across image regions is represented by vision transformers. The tasks, data splits and metrics were different, making it difficult to compare the reported performance. The review distinguishes between disagreement among the annotators on the extent of the lesions and uncertainty in the model's predictions. Only one of the 13 studies reported predictive uncertainty for diagnosis and assessed calibration. It was also the only study to report testing on independent datasets without fine-tuning. Future studies should report per-class performance, provide a definition of what their uncertainty estimates mean, and validate models on independent datasets. Assessment of individual model components, inference time and memory usage would help determine whether the performance gains of hybrid models justify their computational cost.",
+      "authors": [
+        "Shadia Majeed Najm",
+        "Hussein Ahmed Ali"
+      ],
+      "author_count": 2,
+      "venue": "Iraqi Journal for Computers and Informatics",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.25195/ijci.v52i3.1029",
+      "url": "https://doi.org/10.25195/ijci.v52i3.1029",
       "type": "article",
       "concepts": [
-        "Benchmark (surveying)",
+        "Artificial intelligence",
         "Computer science",
-        "Executable",
-        "Visualization",
-        "Data science",
-        "Data visualization"
+        "Machine learning",
+        "Segmentation",
+        "Inference",
+        "Reliability (semiconductor)"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "transformer"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254836596",
+      "title": "COGNITIVE NEURAL ENGINE",
+      "abstract": "Cognitive Neural Engine: A Formal Architecture for Context-Conditioned, Multi-Model Neural Intelligence This paper presents the Cognitive Neural Engine (CNE), a model-independent architectural framework designed to advance how neural intelligence is integrated into enterprise and cognitive AI systems. The rapid evolution of Large Language Models and other foundation models has expanded the capabilities of artificial intelligence. However, deploying these models in complex enterprise environments introduces challenges involving contextual continuity, model selection, evidence reliability, uncertainty management, inference orchestration, traceability and controlled execution. The Cognitive Neural Engine addresses these challenges by establishing a structured framework for coordinating heterogeneous neural capabilities. Rather than relying on a single foundation model, CNE enables different models and specialised neural capabilities to be selected, composed and evaluated according to the requirements of a given task. The proposed architecture covers context-conditioned inference, semantic state assembly, capability registration, model routing, inference planning, bounded execution, evidence fusion, confidence estimation, uncertainty handling, abstention and provenance-aware result formation. A central contribution of this work is the architectural separation between probabilistic neural inference and authoritative decision-making or enterprise execution. Neural models provide intelligence and evidence, while the surrounding cognitive architecture determines how their outputs are interpreted, evaluated and used within defined operational boundaries. The paper develops the architecture through formal models, computational concepts, typed interfaces, reference algorithms, state transitions and security principles. It also outlines an experimental evaluation framework for examining task quality, reliability, calibration, latency, cost efficiency and safe failure behaviour. CNE is conceived as a foundational neural intelligence layer within broader cognitive AI architectures, including CINTENT. Its objective is to make neural intelligence more modular, context-aware, measurable, replaceable and suitable for governed enterprise applications. The broader research proposition is that the future of AI should not depend solely on increasingly capable individual models. It should also depend on the architecture through which intelligence is contextualised, coordinated, evaluated and responsibly applied. Research areas: Cognitive AI, Neural Intelligence, Multi-Model Architectures, Enterprise AI, Context-Aware Computing, Model Routing, AI Governance, Uncertainty Quantification and Responsible AI.",
+      "authors": [
+        "Rajesh Parmar"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25681358",
+      "url": "https://doi.org/10.5281/zenodo.25681358",
+      "type": "article",
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Inference",
+        "Cognitive architecture",
+        "Inference engine",
+        "Machine learning"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "language model"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254843943",
+      "title": "Aware of Being Unaware Confidence Discrimination and Calibration Across 33 Large Language Models",
+      "abstract": "Expressed confidence may distinguish correct from incorrect answers without providing well-scaledprobabilities. This secondary analysis evaluates 46,157 scored responses from 33 language models inMetacognitive Profile Atlas v2.0.0, covering 1,500 shared MMLU items across six domains. Confidencediscrimination is highest, on average, for Applied/Professional items; Formal Reasoning and NaturalScience are the bottom two domains in the equal-model summary. Across all 33 models, meanverbalized-confidence Brier loss exceeds the mean cell-fitted empirical-constant loss in every domain,although verbalized confidence has lower loss in 113 of 198 individual model-domain cells. The empiricalconstant is an optimistic in-sample comparator, not a held-out forecasting baseline. Interpretation islimited by incomplete and selectively retained trials, sparse errors, and a confidence prompt whose zeroanchor denotes a pure guess rather than an explicit correctness probability. The results provide externalmethodological context for the planned Aware of Being Unaware study. They do not measure its intendedparticipants or establish the presence or absence of subjective consciousness. Keywords: metacognition; language models; uncertainty; confidence discrimination; confidencecalibration; AUROC; Brier loss; MMLU; consciousness research.",
+      "authors": [
+        "Daniel Robert Izzo"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25672618",
+      "url": "https://doi.org/10.5281/zenodo.25672618",
+      "type": "preprint",
+      "concepts": [
+        "Brier score",
+        "Correctness",
+        "Computer science",
+        "Context (archaeology)",
+        "Natural language processing",
+        "Interpretation (philosophy)"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "language model"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254845193",
+      "title": "Crop Disease Diagnosis and Remedy Recommendation System Using Deep Learning",
+      "abstract": "Smallholder farmers often cannot reach an expert in time to identify a leaf disease, and most automated classifiers stop at a label. This paper presents a system that turns a single leaf photograph into a diagnosis, a visual explanation and structured remedies. A MobileNetV2 network pretrained on ImageNet is adapted by two-phase transfer learning to the 38 crop-condition classes of PlantVillage (54,305 images, stratified 80/10/10 split). Predictions below a confidence threshold are withheld and the user is asked for a better photograph; Grad-CAM shows the regions behind each decision; and a knowledge base maps every class to its cause and to cultural, organic, chemical and preventive measures. On 5,431 held-out test images the model reaches 97.53% accuracy and a macro F1 score of 0.969, and at τ = 0.70 it accepts 97.39% of images with 98.66% accuracy, in 139 ms per image on a two-core CPU. Robustness tests expose its limits: accuracy falls to 33.15% under strong blur and to 21.88% on 2,578 PlantDoc field images, of which the threshold flags only 23.7%. The results show that a lightweight model is accurate on laboratory images but that field data, blur augmentation and better uncertainty estimates are needed before field use.",
+      "authors": [],
+      "author_count": 0,
+      "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.56726/irjmets106531",
+      "url": "https://doi.org/10.56726/irjmets106531",
+      "type": "article",
+      "concepts": [
+        "Artificial intelligence",
+        "Robustness (evolution)",
+        "Deep learning",
+        "Computer science",
+        "Machine learning",
+        "Field (mathematics)"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "uncertainty",
+        "classifier"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254852287",
+      "title": "Deep Learning Approaches for Reliable Screening of Autism Spectrum Disorder",
+      "abstract": "Autism Spectrum Disorder (ASD) diagnosis relies on specialist instruments such as ADOS-2 and ADI-R, which require several hours of certified clinical time and can delay diagnosis by years. This work investigates whether deep learning applied to neurophysiological and neuroimaging data can provide an objective screening signal to help prioritise referrals. The proposed multimodal framework combines: (1) an EEG pipeline in which short-time Fourier transform (STFT) spectrograms are classified by a hybrid CNN-LSTM model, and (2) an fMRI functional-connectivity pipeline using within-fold ComBat harmonisation and an AUC-weighted classifier ensemble on the ABIDE I dataset. Under strict subject-level cross-validation on a 16-subject EEG cohort, the CNN-LSTM achieved an AUC of 76.67% with an Expected Calibration Error of 0.073 using Monte Carlo Dropout uncertainty estimation. On ABIDE I (996 subjects, 20 sites), the harmonised fMRI ensemble achieved an AUC of 76.05%. A simulated score-level fusion estimated a combined AUC of 83.56%; this fusion result is simulation-based and requires validation on a paired multimodal cohort. The central methodological contribution is leakage-aware evaluation: the same EEG model reports 95.7% AUC under leaky segment-level evaluation but 76.67% under valid subject-level evaluation. This gap shows why conservative subject-level results, calibrated uncertainty, and within-fold harmonisation matter for clinical screening research. This manuscript is based on the author's undergraduate thesis at Sichuan University (June 2026). It has not been peer reviewed and is intended as a screening-research contribution, not a diagnostic tool.",
+      "authors": [
+        "KAWTAR MAJMOU"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25674162",
+      "url": "https://doi.org/10.5281/zenodo.25674162",
+      "type": "article",
+      "concepts": [
+        "Artificial intelligence",
+        "Computer science",
+        "Autism spectrum disorder",
+        "Deep learning",
+        "Neuroimaging",
+        "Electroencephalography"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibrated",
+        "classifier"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254854325",
+      "title": "A Sentiment-Aware Temporal Fusion Framework for E-Commerce Demand Forecasting Using Contextual Deep Learning",
+      "abstract": "Accurate demand forecasting is essential for inventory planning, replenishment, procurement, and fulfilment in electronic commerce. Conventional forecasting systems primarily exploit historical transactions and calendar variables, while customer reviews contain additional information about product experience, delivery quality, and changing customer expectations. Review data, however, is sparse, irregular, text-rich, and delayed relative to the purchase event. Its use without strict temporal alignment can introduce look-ahead bias. This paper proposes SGTF-Net, a sentiment-guided temporal fusion framework for multi-horizon e-commerce demand forecasting. The framework combines product-level transaction histories with contextual representations extracted from review text using a pretrained Bidirectional Encoder Representations from Transformers (BERT) model. Review embeddings and polarity probabilities are aggregated through a hierarchical attention mechanism. An adaptive sentiment gate and temporal cross-attention module regulate the interaction between review-derived information and structured demand features. A Temporal Fusion Transformer (TFT) backbone generates multi-horizon point forecasts and, optionally, quantile forecasts for uncertainty-aware inventory decisions. The proposed evaluation uses the Brazilian E-Commerce Public Dataset by Olist, with product-week demand constructed from order-item records and reviews linked through order identifiers. A forecast-origin availability rule excludes reviews that were not available when each prediction would have been made. Chronological partitions, rolling-origin evaluation, baseline comparisons, ablation experiments, robustness checks, and statistical comparison procedures are specified. Since model training and experimental execution have not yet been completed, this manuscript does not report fabricated numerical results or claim performance superiority. The contribution is a technically specified, leakage-aware architecture and reproducible experimental protocol.",
+      "authors": [
+        "N. Kamaraj"
+      ],
+      "author_count": 1,
+      "venue": null,
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.65725/978-81-180146-2-1/cse/001",
+      "url": "https://doi.org/10.65725/978-81-180146-2-1/cse/001",
+      "type": "book",
+      "concepts": [
+        "Computer science",
+        "Robustness (evolution)",
+        "Deep learning",
+        "Artificial intelligence",
+        "Exploit",
+        "Demand forecasting"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "uncertainty",
+        "transformer"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254840345",
+      "title": "Federated Mixture‐of‐Experts and Large Language Models for Medical AI: A Survey",
+      "abstract": "The growing use of artificial intelligence in healthcare has increased the demand for models that can learn from distributed clinical data while addressing privacy, institutional heterogeneity, personalisation, and deployment constraints. Federated learning (FL) enables collaborative model development without centralising raw patient data, whereas mixture‐of‐experts (MoE) architectures provide conditional computation and expert specialisation for heterogeneous institutions, populations, modalities and clinical tasks. Large language models (LLMs) extend these capabilities to clinical language and multimodal applications but introduce additional challenges involving adaptation, communication, routing privacy, computational cost, and inference. This survey examines the intersection of FL, MoE and LLMs in medical AI. Following a structured literature‐review protocol, we distinguish the systematically selected primary‐study corpus from contextual sources used to describe rapidly evolving software frameworks and inference technologies. We organise the literature according to expert definition, routing strategy, aggregation protocol, personalisation method, privacy‐preserving mechanism, communication efficiency and deployment characteristics. The analysis shows that expert‐based federated approaches can improve specialisation under non‐IID clinical data, but the available evidence remains fragmented and is rarely supported by realistic multicenter evaluation. Routing decisions and expert‐activation statistics also create privacy surfaces that are not addressed by conventional protection of gradients and model parameters alone. In addition, current LLM serving frameworks provide useful memory and batching optimisations but do not natively solve federated synchronisation, expert placement, privacy, or governance. Based on these findings, we identify measurable research directions involving privacy‐preserving routing, expert‐aware aggregation, communication efficient personalisation, standardised cross‐silo benchmarks, and clinically auditable deployment.",
+      "authors": [
+        "Wesley Santana Barreto Rosalem",
+        "João Renato Ribeiro Manesco",
+        "Danilo Samuel Jodas",
+        "Inaê Soares de Figueiredo",
+        "Anderson Raymundo Avila",
+        "João Paulo Papa",
+        "Kelton Augusto Pontara da Costa"
+      ],
+      "author_count": 7,
+      "venue": "Expert Systems",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.1111/exsy.70544",
+      "url": "https://doi.org/10.1111/exsy.70544",
+      "type": "article",
+      "concepts": [
+        "Computer science",
+        "Software deployment",
+        "Personalization",
+        "Intersection (aeronautics)",
+        "Inference",
+        "Data science"
       ],
       "topics": [
         "evaluation"
@@ -81,51 +462,178 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.872,
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254841870",
+      "title": "Ravéori IV - Black-Noise Superphantom Intelligence: A Mathematical Theory of Recursive Self-Improvement, Hidden Learning Dynamics, Autonomous Continuous Adaptation, and Direct Transformer Weight Modification",
+      "abstract": "Ravéori IV - Black-Noise Superphantom Intelligence introduces a mathematical and computational framework for recursive self-improvement (RSI), addressing a fundamental problem in artificial intelligence research: how can an intelligent system improve its own capacity to generate further improvements? The research develops a unified mechanism through which an artificial intelligence system can modify its internal parameters, revise the learning rules responsible for those modifications, and continuously adapt the mathematical structures governing its future learning behavior. At the center of Ravéori IV lies a distinction between the intelligence a system currently expresses and the intelligence it possesses through its capacity for future adaptation. Two systems may exhibit identical observable behavior, produce identical answers, and implement identical immediate transformations while possessing fundamentally different abilities to learn from subsequent experience. Ravéori IV establishes a mathematical framework for identifying, measuring, controlling, and recursively modifying this hidden difference. The name Black-Noise Superphantom Intelligence describes this latent dimension of computational intelligence, in which transformations that remain invisible to present observations can substantially alter future learning dynamics. The fourth generation extends the Ravéori research program into actual transformer parameter modification, persistent autonomous learning, recursive improvement of the improver itself, and the mathematical foundations of open-ended computational self-development. 1. Mathematical foundations of recursive intelligence Ravéori IV introduces a positive-definite block-matrix representation of an adaptive intelligence system. \\[ P= \\begin{pmatrix} A&B\\\\ B^\\top&C \\end{pmatrix}\\succ0 \\] The visible component \\(B\\) determines the system's immediate observable transformation, while the hidden components \\(A\\) and \\(C\\) govern its response to subsequent learning signals. A reciprocal pair of nonlinear transformations is constructed through \\[ P_{\\pm} = L\\left(\\sqrt{I+T^2}\\pm T\\right)L^\\top, \\] where \\[ LL^\\top=P, \\qquad T=\\eta L^\\top S(G)L. \\] This construction separates two complementary processes. The generation of immediately observable computational improvements. The modification of the underlying capacity to generate future improvements. The mathematical framework permits the second process to occur while preserving the system's current observable output exactly. This provides a formal mechanism for studying intelligence as a dynamically modifiable learning capacity. 2. Recursive improvement of the improver itself One of the principal objectives of Ravéori IV is to develop a rigorous distinction between ordinary optimization and recursive self-improvement. The framework investigates three interconnected levels of adaptation. First-order improvement. Modification of the parameters responsible for solving a task. Second-order improvement. Modification of the learning rule responsible for generating parameter updates. Recursive improvement. Modification of the internal structures governing how the learning rule subsequently changes itself. Within the proposed architecture, the matrices responsible for transforming learning signals also participate directly in their own revision. Consequently, previous improvements can influence the mathematical mechanism through which subsequent improvements are produced. The research develops controlled experimental comparisons designed to distinguish improvements in immediate task performance from genuine changes in the effectiveness of an improver. 3. Exact identification of hidden learning dynamics Ravéori IV establishes necessary and sufficient conditions for recovering hidden learning behavior from controlled observations. The results include: Exact identification of hidden learning operators up to reciprocal scaling. A graph-theoretic characterization of identifiability. Optimal adaptive and nonadaptive observation complexity. Exact lower bounds on the number of required learning probes. Identification of continuously changing learning systems without requiring resets under the specified observation interface. Mathematical characterization of otherwise indistinguishable adaptive states. A central result establishes that an adaptive observation procedure requires exactly \\[ \\max(n,m) \\] rank-one probes to recover the hidden learning matrices up to their unavoidable reciprocal-scale ambiguity. Under the stated assumptions, this optimal observation count remains achievable while the system continues modifying itself. These results provide a potential mathematical foundation for measuring the internal development of adaptive intelligence systems independently of their immediate benchmark performance. 4. Optimal control of future learning capacity The manuscript develops an exact theory of transformations between hidden learning states. For unnormalized rank-one revisions, the research establishes necessary and sufficient reachability conditions involving positive-semidefinite ordering and synchronized determinant growth. The minimum number of required revisions is proved to be \\[ N_{\\min} = \\max\\left\\{ \\operatorname{rank}(A_1-A_0), \\operatorname{rank}(C_1-C_0) \\right\\} \\] whenever the stated reachability conditions hold. The normalized construction subsequently establishes that every pair of positive-definite, trace-normalized hidden learning matrices is reachable. An explicit shortest-path construction is provided. This enables the mathematical study of how efficiently an adaptive system can transform its own learning architecture into a more desirable configuration while retaining its current observable behavior. 5. Expressive power and computational universality Ravéori IV investigates the computational capabilities of collections of recursively adaptive states. The research establishes: Exact realization of arbitrary self-adjoint linear response operators through signed combinations of centered learning states. Optimal representation complexity determined by the rank of a transformed operator. Representation of general rectangular linear transformations. Exact polynomial expressivity bounds for multilayer constructions. Sharp computational depth bounds for parity functions. Universal computation through repeated local transformations with expandable memory. For the specified scalar architecture, the maximum realizable polynomial degree after \\(d\\) computational layers is exactly \\[ 3^d. \\] A corresponding construction with fixed teaching inputs realizes degree \\[ 2^d. \\] These results establish a connection between recursive learning dynamics, matrix geometry, computational expressivity, and the theoretical possibility of programmable self-modifying systems. 6. Autonomous continuous recursive self-improvement The manuscript develops several mathematical models of autonomous improvement across an open computational horizon. For an unknown positive-definite quadratic task family, the proposed mechanism autonomously reconstructs an exact one-step solver through feedback-driven revisions. Each informative revision removes precisely one remaining error dimension, preserves previously acquired solutions, and strictly reduces the expected squared error on fresh isotropic tasks. The required number of informative revisions is proved to be rank-optimal. The research further establishes a countably extensible construction admitting: Infinitely many strict improvements. Continuous accumulation of acquired learning capabilities. Preservation of previously solved components. Convergence of population error toward zero. Autonomous adaptation without a predetermined terminal generation. A separate theoretical construction permits the search space to contain arbitrary finite computational descriptions, including programs capable of modifying their own learning procedures. Under the stated assumptions concerning evaluation, sampling, computational resources, and statistical accuracy, the construction converges toward the supremum of achievable expected performance over almost surely terminating causal programs. The manuscript also establishes fundamental limitations on universal improvement guarantees, clarifying the mathematical conditions under which indefinite recursive development is possible. 7. Direct modification of real transformer weights Ravéori IV implements and evaluates its proposed learning mechanism on two pretrained transformer language models. Transformer Modified layer Weight matrix Parameters SmolLM2-135M 29 576 × 1,536 884,736 Qwen2.5-0.5B 23 896 × 4,864 4,358,144 The implementation directly modifies the internal feed-forward down-projection matrices of both transformers. The proposed architecture incorporates: Twelve dynamically constructed physical weight-update directions. Gradient-based and normalized edit generation. Full-vocabulary Fisher geometry. Recursive adaptation of hidden learning matrices. Differentiation through actual transformer weight modifications. Persistent parameter updates across successive learning episodes. Checkpoint serialization, restoration, and continued learning. Continuous processing of incoming textual information. The experimental implementation uses genuine internal transformer parameter changes with independently verified full-network evaluation. 8. Experimental evidence of improvement in the improver The research evaluates whether a recursively trained improver can generate better modifications when applied to fresh copies of the same transformer. Across three separate SmolLM reset experiments comprising 160 articles and 15,360 evaluated target tokens, the recursively trained improver outperformed its initial version on 114 of 160 articles. Method Pooled perplexity ↓ O",
+      "authors": [
+        "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki",
+        "Maciej Nowicki"
+      ],
+      "author_count": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25700197",
+      "url": "https://doi.org/10.5281/zenodo.25700197",
+      "type": "article",
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Observable",
+        "Reciprocal",
+        "Mathematical theory",
+        "Mathematical model"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "language model"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7254850879",
+      "title": "Agentic-RAN: Safety-Governed Agentic Intelligence for Open RAN",
+      "abstract": "What's Changed Switch to MIT license; update README, data prep, aggregator, and compose to use dataset/ with feature mapping by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/27 Refactor Docker & data prep workflow, improve aggregation/reporting, update README and license to MIT by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/28 Fix benchmark pipeline to use srsLTE *_metrics.csv schema and time-aware splits by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/29 Remove source_files_used from final report by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/30 Add residual & temporal model family, peak-aware loss, and enhanced reporting by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/31 Add residual model family, peak-aware weighted Huber loss, and peak metrics + reporting by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/32 Add agentic traffic-aware RAN pipeline: feature engineering, agentic models, policy, and reporting by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/33 Fix duplicate-label crash in feature enrichment by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/34 Add slice-aware DRL control stack and offline RANControlEnv for agentic scheduling by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/35 Add agentic DRL pipeline for RAN control (env, data, agents, rewards, scripts, reporting, tests) by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/36 Add agentic DRL pipeline for RAN control: env, agents, data, scripts, reporting and tests by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/37 Add agentic DRL benchmark: env, agents, data, scripts, reporting and tests by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/38 Add SOTA regressors and vectorize train/test pipeline by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/39 Add pipeline stdout logs, set DRL episodes to 500, and vectorized CPU inference by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/40 Add pipeline logging, DRL episode control, vectorized DRL action selection, and training/eval prints by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/41 Speed up DRL benchmark with reduced dataset and clearer progress output by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/42 Handle non-matching prediction sample sets during report aggregation by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/43 Refocus benchmark on main slice-aware forecasting and SafeGraphAgent-RAN by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/44 Add benchmark runner, model library, SafeGraphAgent components, Docker updates and tests by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/46 Simplify pipeline: add generate_data / train / test / run-all Docker workflow by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/47 Make RANControlEnv causal by adding transition-model world simulator by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/48 Introduce dataset-based transition model and simulated-step RAN env; slim Docker image and new run script by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/49 Align benchmark test targets across all model sequence lengths by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/50 Fix flaky prediction alignment assertion in test pipeline by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/51 Compare sorted prediction indices and warn instead of failing when misaligned by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/52 rebuild Agentic-RAN as an efficient policy-selection engine by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/53 Agentic-RAN v2: safety-governed O-RAN research control platform by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/60 Agentic-RAN 2.1: real-data benchmark and deployment readiness lab by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/61 Add COMMAG offline RL benchmark by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/62 Fix COMMAG Compose write permissions by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/63 Add multi-objective COMMAG offline policy study by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/64 Agent/commag multi objective offline study by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/65 Add full COMMAG publication benchmark on Python 3.13 by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/66 Fix publication benchmark for Python 3.13 and remove legacy PPO runtime by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/67 Fix COMMAG publication tree discovery without GitHub REST API by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/68 Finalize publication evidence with independent OPE, clustered stats, and HTML report by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/69 Fix publication OPE support with experiment cross-fitting by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/70 Update pandas requirement from <3,>=2.2 to >=2.2,<4 in the python-dependencies group by @dependabot[bot] in https://github.com/vtavakkoli/Agentic-RAN/pull/71 Strengthen offline RAN evidence: temporal switching, conditional overlap, supported RL backups and ablations by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/72 Research: support-aware Agentic-RAN and matched safety-gated RL baselines by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/73 Test experimental support guard and matched wrappers end to end by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/74 Research: validation-calibrated support re-ranking and action-dependent MPC by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/75 Research: blocked conformal calibration, abstention outcomes and paired MPC evidence by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/76 Fix all-abstain conformal controller: feasible alpha, episode-mean SLA risk, and gate diagnostics by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/77 Research: Boltzmann, behavior-cloning, KL-Gibbs and behavior-tree controllers with matched evidence by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/78 Research: incumbent-relative safe improvement, constraint-aware control, Jev adapter, and action audit by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/80 Research: Adaptive Pareto Hybrid combining conformal, slice risk, behavior prior and verified hold by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/81 Research: action-dependent digital twin with offline CQL and distributional CVaR control by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/82 Name the priority controller PULSE-RAN and benchmark it against all twin controllers by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/83 Correct PULSE-RAN evaluation: use real pinned Colosseum COMMAG traces, not toy simulator by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/84 Research: Agentic-RAN v3 Joint-Slice Advantage-Gated Control on real COMMAG by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/85 Research: physical NRB capacity, executed ns-3/Colosseum bridge, and advantage learning from interventions by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/87 Research: physical PRB budgets, executed ns-3 control protocol, and supported advantage learning by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/86 Fix Python 3.13 CI physical PRB import and add PPO weight-space editing experiment by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/88 Fail fast on missing BWP manifest; instrument slow PULSE shadow and increase COMMAG download concurrency by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/89 Docker-native ns-O-RAN Gym build and active Agentic-RAN benchmarking with publication gate by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/90 Bump python from 3.13-slim to 3.15-slim by @dependabot[bot] in https://github.com/vtavakkoli/Agentic-RAN/pull/79 Add reproducible final-algorithm RAN Gym Docker evaluation and IEEE Access evidence audit by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/91 Add multi-training-seed Docker RAN Gym publication research campaign by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/92 Fix native ns-O-RAN Docker build: use pinned Waf toolchain and correct status file by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/93 Fix native RAN Gym Docker apt 404: migrate EOL Bullseye to Bookworm by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/94 Keep native ns-O-RAN on Python 3.13 Bookworm; run legacy Waf explicitly with Python 3.11 by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/95 Fix GCC 12 optimized ns-O-RAN Waf build: narrowly demote use-after-free warning by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/96 Replace obsolete ns-O-RAN Gym native Docker with pinned, independently verified ns3-gym 3.49 by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/97 docs: professional Agentic-RAN README with CI and technology badges, architecture and real ns-3 results by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/98 Add reproducible IEEE Access Docker train/test/native-simulation/evidence-report pipeline by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/99 Fix IEEE Access PowerShell script under corporate Constrained Language Mode by @vtavakkoli in https://github.com/vtavakkoli/Agentic-RAN/pull/100 PA-SPI anchored safe improvement, fresh-seed stress campaign and one-command research re",
+      "authors": [
+        "Vahid Tavakkoli",
+        "Kabeh Mohsenzadegan"
+      ],
+      "author_count": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-27",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25690671",
+      "url": "https://doi.org/10.5281/zenodo.25690671",
+      "type": "software",
+      "concepts": [
+        "Computer science",
+        "Inference",
+        "Pipeline (software)",
+        "Schema (genetic algorithms)",
+        "Benchmark (surveying)",
+        "Machine learning"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "agent"
+      ],
+      "score": 0.669,
+      "score_parts": {
+        "recency": 0.931,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 1
+    },
+    {
+      "id": "W7203706925",
+      "title": "Assessing the reliability of LLM-generated phenotype–genotype associations through external validation",
+      "abstract": "BACKGROUND: Phenotype-genotype associations underpin precision medicine. However, the rapid growth of scientific evidence has made manual curation of these associations increasingly labor-intensive and incomplete. Large language models (LLMs) could generate this knowledge at scale, but how far their outputs are supported by established genomic knowledge bases remains unclear. MATERIALS AND METHODS: Four LLMs, Claude Sonnet 4.6, DeepSeek V4 Flash, Gemini 3 Flash Preview, and GPT-5.5, were benchmarked on 6 zero-shot task categories covering forward and reverse phenotype-gene and phenotype-SNP generation. The resulting 4196 associations were verified through phenotype normalization, ontology mapping, identifier validation against Ensembl, and evidence matching in the GWAS Catalog and OMIM. Associations were assigned a fused evidence level of strong, moderate, weak, or none. RESULTS: Overall, 64.8% of generated associations had strong or moderate support from the GWAS Catalog or OMIM, 68.8% for phenotype-gene, and 54.1% for phenotype-SNP associations. Claude Sonnet 4.6 had the highest documentation rate at 69.3%, followed by GPT-5.5 at 66.1%, DeepSeek V4 Flash at 61.9%, and Gemini 3 Flash Preview at 59.7%. In a stratified manual review, 42.0% of sampled unmatched associations were attributed to ontology mapping mismatch or incomplete database coverage. Conversely, 12.0% (95% CI, 7.7-18.2) of documented associations were false positives, mostly automated phenotype matches of similar but biologically distinct traits. CONCLUSION: LLMs can support scalable generation of candidate phenotype-genotype associations. Performance varied substantially by relation type and was lower for SNP-level and rare disease associations, highlighting both the limitations of current genomic resources and the need for rigorous validation pipelines.",
+      "authors": [
+        "Caiwan Sun",
+        "Yi Xin",
+        "Sarah Zeng",
+        "Sudeep D. Sunthankar",
+        "Wu-Chen Su",
+        "Jacob Lynn",
+        "Sergio Mundo",
+        "Mojgan Babanejad"
+      ],
+      "author_count": 10,
+      "venue": "Journal of the American Medical Informatics Association",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.1093/jamia/ocag217",
+      "url": "https://doi.org/10.1093/jamia/ocag217",
+      "type": "article",
+      "concepts": [
+        "Computer science",
+        "Scalability",
+        "Pipeline (software)",
+        "Task (project management)",
+        "Reliability (semiconductor)",
+        "Personalized medicine"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "language model"
+      ],
+      "score": 0.64,
       "score_parts": {
         "recency": 0.867,
-        "citations": 0.774,
+        "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
       "age_days": 2
     },
     {
-      "id": "W7160930371",
-      "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
-      "abstract": "Online Temporal Action Localization (On-TAL) aims to detect the occurrence time and category of actions in untrimmed streaming videos immediately upon their completion. Recent advancements in this field focus on developing more sophisticated frameworks, shifting from Online Action Detection (OAD)-based aggregation paradigm to instance-level understanding. However, existing approaches are typically trained on specific domains and often exhibit limited generalization capabilities when applied to arbitrary videos, particularly in the presence of previously unseen actions. In this paper, we introduce a new task called Online Zero-shot Temporal Action Localization (OZ-TAL), which aims to detect previously unseen actions in an online fashion. To address this task, we propose VFEAL, a training-free framework built on off-the-shelf vision-language models (VLMs). VFEAL first extracts visual and textual representations with class-specific prompts, and then enhances visual representations through a memory-guided feature enhancement mechanism. It further mitigates the inference bias of VLMs with a background-aware K-way classification strategy. Finally, an online action span prediction module is employed to generate action instances. Extensive experiments on THUMOS14 and ActivityNet-1.3 demonstrate that VFEAL achieves strong performance on the OZ-TAL benchmark. The code is available at https://github.com/Chaolei98/OZ-TAL.",
+      "id": "W7254773857",
+      "title": "Multi-Agent Artificial Intelligence in Medicine: Collaborative AI Systems for Diagnosis, Treatment, and Clinical Decision-Making",
+      "abstract": "Multi-agent artificial intelligence (AI) represents an emerging paradigm in healthcare in which multiple autonomous or semi-autonomous intelligent agents collaborate to address complex clinical problems. Unlike conventional AI systems that typically perform specific tasks independently, multi-agent systems (MAS) involve several specialized agents that communicate, exchange information, and coordinate their activities to achieve shared clinical objectives. Each agent can be designed to perform particular functions, such as interpreting medical images, analyzing laboratory results, evaluating patient histories, identifying potential diagnoses, or recommending therapeutic interventions. By integrating these complementary capabilities, multi-agent AI systems offer opportunities to improve diagnostic accuracy, treatment personalization, and clinical decision-making. In diagnostic medicine, collaborative AI agents can independently assess different dimensions of a patient's clinical presentation and subsequently integrate their findings to generate comprehensive diagnostic assessments. For example, an imaging agent may identify suspicious abnormalities in radiological examinations, while another agent evaluates laboratory findings and a clinical reasoning agent considers symptoms, medical history, and potential differential diagnoses. Communication among these agents can facilitate the identification of inconsistencies, reduce individual model limitations, and provide more comprehensive diagnostic recommendations. Such approaches may be particularly valuable in complex and multidisciplinary conditions, including cancer, cardiovascular diseases, neurological disorders, and infectious diseases. In therapeutic decision-making, multi-agent AI can support the development of individualized treatment strategies by integrating information from clinical guidelines, patient characteristics, treatment responses, and available therapeutic options. Specialized agents may evaluate pharmacological interventions, assess potential adverse effects, predict treatment outcomes, and monitor disease progression. Their collaborative outputs can help clinicians compare alternative interventions and adapt treatment plans according to changing clinical circumstances. Furthermore, integration with electronic health records and clinical monitoring systems may facilitate continuous patient assessment and timely intervention. Despite these opportunities, implementing multi-agent AI in clinical practice presents important challenges, including communication failures, conflicting recommendations, data privacy concerns, algorithmic bias, computational requirements, and limited external validation. Ensuring transparency, reproducibility, interoperability, and appropriate human oversight is essential for safe deployment. Importantly, these systems should complement rather than replace clinical expertise and professional responsibility. Future research should prioritize prospective clinical validation, standardized evaluation frameworks, and real-world implementation studies. Ultimately, collaborative multi-agent AI systems could facilitate more integrated, efficient, and personalized healthcare by combining specialized computational capabilities with human clinical judgment.",
       "authors": [
-        "Chaolei Han",
-        "Hongsong Wang",
-        "Xin Gong",
-        "Jie Gui"
+        "Parastoo Moradjafari",
+        "Mehrdad Baratian",
+        "Nasrin Salimian",
+        "Hamed Zare",
+        "Seyedeh Zahra Emadi",
+        "Hedieh Piraneh",
+        "Tayebe Nazari",
+        "Sina Memarzadeh"
       ],
-      "author_count": 4,
-      "venue": "IEEE Transactions on Image Processing",
-      "published": "2026-12-25",
-      "cited_by": 2,
-      "doi": "https://doi.org/10.1109/tip.2026.3765805",
-      "url": "https://doi.org/10.1109/tip.2026.3765805",
-      "type": "article",
+      "author_count": 35,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25657242",
+      "url": "https://doi.org/10.5281/zenodo.25657242",
+      "type": "book",
       "concepts": [
         "Computer science",
         "Artificial intelligence",
-        "Focus (optics)",
-        "Action (physics)",
-        "Task (project management)",
-        "Generalization"
+        "Identification (biology)",
+        "Multidisciplinary approach",
+        "Applications of artificial intelligence",
+        "Intelligent agent"
       ],
       "topics": [
         "evaluation"
       ],
       "matched_terms": [
-        "benchmark",
-        "language model"
+        "evaluation",
+        "agent"
       ],
-      "score": 0.724,
+      "score": 0.64,
       "score_parts": {
         "recency": 0.867,
-        "citations": 0.279,
+        "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
@@ -161,14 +669,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254781798",
@@ -205,14 +713,14 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254791473",
@@ -244,14 +752,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254806003",
@@ -276,24 +784,21 @@
         "Ant colony optimization algorithms"
       ],
       "topics": [
-        "rag",
-        "evaluation"
+        "rag"
       ],
       "matched_terms": [
         "retrieval",
         "augmented",
-        "generation",
-        "benchmark",
-        "language model"
+        "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254779602",
@@ -327,14 +832,135 @@
         "benchmark",
         "transformer"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": false,
+      "age_days": 2
+    },
+    {
+      "id": "W7254772583",
+      "title": "From Fingerprints to 3D Structure-Aware Transformers: Evaluating Ames Mutagenicity Modeling Pipelines under Repeated Scaffold-Balanced Evaluation",
+      "abstract": "Computational Ames mutagenicity models can accelerate early toxicity screening, but differences in data sets, inconsistent label reconciliation, and disparate evaluation protocols make published pipelines difficult to compare. We evaluated fixed-vector fingerprint, Chemprop directed message-passing graph, ChemBERTa SMILES sequence transformer, and Uni-Mol three-dimensional (3D) geometric pipelines on a harmonized data set of 11,805 unique compounds under one shared design of 25 repeated scaffold-balanced 80/10/10 splits. Fine-tuned Uni-Mol v2 reached the highest individual-pipeline ROC-AUC (87.57 ± 2.25%), and a cross-representation ensemble of graph, SMILES, and fingerprint models ranked first overall (ROC-AUC 87.82 ± 1.43%; accuracy 80.49 ± 1.78%). Weight-decomposed low-rank adaptation (DoRA) achieved an overall performance similar to full fine-tuning while updating under 2.2% of encoder parameters, whereas freezing the encoder cost up to 8.8 percentage points in ROC-AUC and the choice of pooling operator moved it by less than one point. Finally, detailed performance mapping across molecular weight, lipophilicity, and structural alert categories clarifies domain-specific model reliability, providing essential context to complement aggregate benchmark metrics.",
+      "authors": [
+        "Sargol Mazraedoost",
+        "Yeonjoon Kim"
+      ],
+      "author_count": 2,
+      "venue": "ACS Omega",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.1021/acsomega.6c10434",
+      "url": "https://doi.org/10.1021/acsomega.6c10434",
+      "type": "article",
+      "concepts": [
+        "Pooling",
+        "Computer science",
+        "Context (archaeology)",
+        "Data mining",
+        "Pipeline transport",
+        "Complement (music)"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "transformer"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "W7254774433",
+      "title": "Amortized Bayesian Mechanism Inference for Zero-Shot Counterfactual Prediction of Decision-Dependent Delivery Shortfall Risks in Microgrids",
+      "abstract": "Microgrids participating in electricity markets must commit to power delivery in advance, while actual delivery is shaped by renewable generation fluctuations and internal energy management system policies. Evaluating delivery shortfall risks under unobserved commitment scenarios remains challenging for conventional forecasting methods. To address this issue, this paper proposes an Amortized Bayesian Mechanism Inference framework for zero-shot counterfactual risk prediction. By decoupling latent mechanism identification from physical forward simulation, the framework infers invariant control parameters from unordered historical records and propagates posterior uncertainty through a constrained physical simulator to construct complete delivery shortfall distributions. Empirical evaluations across fourteen full-distribution prediction methods demonstrate that the proposed framework achieves superior distributional fit, tail risk accuracy, and historical sample efficiency within unobserved commitment gaps.",
+      "authors": [
+        "Chusong Zhang",
+        "Yunting Yao",
+        "Chen Tao",
+        "Yingjun Wu",
+        "Yuanxing Xia",
+        "Yuanyi Chen",
+        "Qiang Yang"
+      ],
+      "author_count": 7,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25646106",
+      "url": "https://doi.org/10.5281/zenodo.25646106",
+      "type": "preprint",
+      "concepts": [
+        "Counterfactual thinking",
+        "Computer science",
+        "Commit",
+        "Bayesian probability",
+        "Econometrics",
+        "Identification (biology)"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "uncertainty",
+        "prediction"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 2
+    },
+    {
+      "id": "W7254779245",
+      "title": "Knowledge vs. Intelligence: Developmental Learning, Autonomous Acquisition, and Evaluation",
+      "abstract": "Modern artificial intelligence systems exhibit strong performance across language, code generation, mathematical subproblems, perception, and tool use. However, benchmark performance alone does not resolve a foundational scientific question: to what extent do these capabilities reflect human-curated knowledge encoded during training versus generalizable, adaptive intelligence? This report examines the distinction between knowledge and intelligence in contemporary AI, reviews developmental and continual-learning frameworks, and proposes a falsifiable experimental protocol comparing pretrained baselines, controlled minimal-prior learners, and hybrid systems. We critically audit recent empirical claims regarding AI-assisted mathematical discovery and agent sandbox escape, separating verified findings from unsubstantiated claims of autonomous consciousness or data-free self-creation. Finally, we outline an eight-step validation roadmap and analyze strategic implications for AI infrastructure, evaluation, and enterprise adoption.",
+      "authors": [
+        "Sharad Gupta"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25649297",
+      "url": "https://doi.org/10.5281/zenodo.25649297",
+      "type": "report",
+      "concepts": [
+        "Falsifiability",
+        "Artificial intelligence",
+        "Computer science",
+        "Audit",
+        "Benchmark (surveying)",
+        "Knowledge management"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "agent"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 2
     },
     {
       "id": "W7254780228",
@@ -368,14 +994,14 @@
         "calibrated",
         "prediction"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254783540",
@@ -413,14 +1039,14 @@
         "calibrated",
         "classifier"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254788401",
@@ -451,14 +1077,14 @@
         "calibration",
         "classifier"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254802318",
@@ -490,14 +1116,90 @@
         "calibrated",
         "transformer"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": false,
+      "age_days": 2
+    },
+    {
+      "id": "W7254803819",
+      "title": "Assessing the Reliability of AI-Generated Biomedical Science Communication: A Methodological Protocol",
+      "abstract": "The use of generative language models in biomedical science communication requires tools that distinguish readability from fidelity to the original research. This contribution proposes an assessment protocol based on a structured comparison of a popular science article with the full text of its source publication. The method combines a source evidence sheet, a register of verifiable claims, an error taxonomy and a six-dimensional rubric, with each dimension rated from 0 to 4. Material errors are documented separately from the overall score so that linguistic quality cannot compensate for misleading representations of findings. The protocol specifies independent human assessment, traceable judgments and calibration procedures. This is a methodological contribution: it presents no experimental sample or estimates of model reliability. The validity of the rubric and agreement between assessors remain to be examined empirically.",
+      "authors": [
+        "Edoardo Capuano"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25668036",
+      "url": "https://doi.org/10.5281/zenodo.25668036",
+      "type": "article",
+      "concepts": [
+        "Computer science",
+        "Readability",
+        "Protocol (science)",
+        "Rubric",
+        "Fidelity",
+        "Reliability (semiconductor)"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "language model"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "W7254842618",
+      "title": "XAIHealth Analytics",
+      "abstract": "XAIHealth Analytics is a research software platform integrating counterfactual explainable artificial intelligence (XAI), predictive healthcare analytics, thyroid pattern classification, exploratory oncology outcome modeling, and responsible AI evaluation. Key features: Counterfactual explainable AI and interpretable machine learning. Thyroid classification and oncology outcome modeling. Machine learning model comparison and performance evaluation. Prediction reliability, uncertainty quantification, and calibration assessment. Reproducible research benchmarks and analytical experiments. Interactive browser-based research environment. Structured research data exports and technical documentation. The software supports reproducible healthcare AI research using synthetic and historical research datasets. Its research direction is informed by peer-reviewed publications in explainable AI and machine learning-enabled clinical decision support systems. GitHub Repository: https://github.com/adibhossain998/XAIHealth-Analytics Intended use: Research and education.",
+      "authors": [
+        "Adib Hossain"
+      ],
+      "author_count": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25676054",
+      "url": "https://doi.org/10.5281/zenodo.25676054",
+      "type": "software",
+      "concepts": [
+        "Counterfactual thinking",
+        "Computer science",
+        "Data science",
+        "Analytics",
+        "Predictive analytics",
+        "Software"
+      ],
+      "topics": [
+        "calibration"
+      ],
+      "matched_terms": [
+        "calibration",
+        "prediction"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 2
     },
     {
       "id": "W7254773066",
@@ -528,14 +1230,14 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7254780383",
@@ -566,52 +1268,130 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": false,
+      "age_days": 2
+    },
+    {
+      "id": "W7254781811",
+      "title": "An Intelligent Machine Learning-Based Framework for Detection, Recognition, and Classification of Covid-19 and Other Pulmonary Infections",
+      "abstract": "The rapid progression of COVID-19 underscored the need for reliable diagnostic frameworks capable of addressing lesion heterogeneity and multiscale variations in pulmonary CT imaging. Conventional Convolutional Neural Networks (CNNs), while effective in local feature extraction, often fail to capture long-range dependencies, whereas transformer-based models demand extensive datasets and are computationally expensive. To overcome these limitations, this study proposes a novel multi-scale spectral–spatial attention architecture that integrates adaptive frequency gating, phase-aware modulation, and dual-pool classification heads. The methodology employs parallel convolutional paths for fine-grained and global feature extraction, spectral fusion through Fourier domain modulation, and strip pooling for long-range anatomical context. The fused representation is processed through global average and max pooling to ensure robustness against spatial variability, followed by fully connected layers optimized with AdamW and label-smoothed binary cross-entropy. The experimental evaluation on the SARS-CoV-2 CT-scan dataset demonstrated superior diagnostic performance, achieving accuracy from 94% to 96%, sensitivity of 0.99 for COVID cases, and balanced specificity across non-COVID cohorts. Extended metrics, including AUC-ROC, Matthews correlation coefficient, and Cohen’s kappa, confirm the reliability and generalization capability of the framework. The proposed architecture not only surpasses the conventional CNN and hybrid transformer baselines but also provides interpretable outputs, establishing a scalable and examiner-proof foundation for clinical deployment in COVID-19 diagnostic workflows.",
+      "authors": [
+        "Aneel Narayanapur",
+        "Shivayogi Ullagaddi"
+      ],
+      "author_count": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25653601",
+      "url": "https://doi.org/10.5281/zenodo.25653601",
+      "type": "article",
+      "concepts": [
+        "Pooling",
+        "Computer science",
+        "Artificial intelligence",
+        "Convolutional neural network",
+        "Robustness (evolution)",
+        "Machine learning"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "evaluation",
+        "transformer"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
-      "age_days": 1
+      "age_days": 2
     },
     {
-      "id": "W7254782003",
-      "title": "Beyond accuracy: a statistical framework for detecting hidden reasoning failures in large language models",
-      "abstract": "How much of the disagreement between answers to reworded problems comes from sampling variability? This methods study introduces a benchmark of 1,000 reasoning problems and 7,000 prompts, a Python package called flipaudit and an interactive browser-based auditor. Across 13,000 simulated benchmark runs, the study examines accuracy, sensitivity to wording, repeated-sample disagreement and calibration. In the steady profile, nominal 95% intervals for accuracy across six wordings covered the truth in 47.2% of runs when responses were treated as independent and 95.0% when problems were the sampling units. All reported results come from simulated models. No deployed language model was evaluated. Interactive tools and replication fileshttps://aderovick.github.io/beyond-accuracy/",
+      "id": "W7254785326",
+      "title": "A 22-Query Paraphrase and Cross-Lingual Stress Set for Agent Memory Retrieval: Dataset and Embedding Benchmark Report",
+      "abstract": "Data descriptor and benchmark report. A manually constructed 22-query stress set for agent memory retrieval: 14 paraphrase and 8 cross-lingual queries, 18 Chinese and 4 English query texts, each linked to an opaque target identifier in an internal 809-document memory corpus. Reported results: on the 22-query hard set, nomic-embed-text-v1.5-Q achieved 36.4% dense and 54.5% hybrid convex R@5; potion-multilingual-128M achieved 50.0% dense and 54.5% hybrid R@5; paraphrase-multilingual-MiniLM-L12-v2 achieved 54.5% dense and 59.1% hybrid R@5. Cross-lingual and paraphrase subgroup values are reported as tabulated in the source, with the source's MiniLM cross-lingual table/prose discrepancy documented explicitly. Included: paper PDF and Markdown, query dataset in JSONL and CSV, dataset summary, embedding benchmark summary CSV, figures and source data, and evaluation script snapshot. Boundary: n = 22, single internal corpus, target documents not redistributed, aggregate source results only, not a general model ranking.",
       "authors": [
-        "Victor Odhiambo Adero"
+        "Everest An"
       ],
       "author_count": 1,
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "published": "2026-12-26",
       "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25655798",
-      "url": "https://doi.org/10.5281/zenodo.25655798",
+      "doi": "https://doi.org/10.5281/zenodo.25658685",
+      "url": "https://doi.org/10.5281/zenodo.25658685",
       "type": "article",
       "concepts": [
-        "Computer science",
+        "Paraphrase",
         "Benchmark (surveying)",
-        "Artificial intelligence",
-        "Python (programming language)",
-        "Machine learning",
-        "Sampling (signal processing)"
+        "Computer science",
+        "Set (abstract data type)",
+        "Embedding",
+        "Artificial intelligence"
       ],
       "topics": [
         "evaluation"
       ],
       "matched_terms": [
         "benchmark",
-        "language model"
+        "agent"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": true,
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "W7254786112",
+      "title": "Gait-Aware Agentic Framework for Anticipatory Pedestrian Crossing Prediction and Safety Decision-Making",
+      "abstract": "Autonomous vehicles must anticipate whether a pedestrian is about to cross and turn that uncertain estimate into a timely safety action. We present a gait-aware agentic framework in which gait features from MediaPipe pose estimation are fused with trajectory features in a two-stream LSTM; a risk layer combines the predicted crossing probability with a vision-only time-to-contact estimate obtained from bounding-box expansion; and a rule-based planner chooses between continuing, slowing down with a warning, and emergency braking. On JAAD, gait–trajectory fusion improves concurrent crossing recognition over trajectory alone (0.831 vs. 0.802 F1 over three seeds), and the deployment configuration reaches 78.8% accuracy and 0.845 F1. When crossing onset must be predicted 0.5–3.0 s ahead, the model clearly exceeds the majority-class baseline only from 2.5 s, reaching 0.719 F1 at 3.0 s, and gait no longer helps: trajectory-only prediction matches or exceeds fusion at every horizon. At a 2.0 s horizon, the three-level policy lowers missed interventions from 27.1% to 19.2% and emergency braking for non-crossing pedestrians from 35.8% to 14.4% relative to a prediction-only policy. Without retraining, the JAAD model transfers to PIE with a ROC-AUC of 0.741 but requires threshold recalibration. On the standard JAAD-beh benchmark, gait alone reaches 0.58 accuracy and 0.60 ROC-AUC, competitive with early published methods. Code: https://github.com/ryaull/gait-aware-pedestrian-risk-prediction",
+      "authors": [
+        "Rahul Neupane",
+        "P. Nithyakani"
+      ],
+      "author_count": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published": "2026-12-26",
+      "cited_by": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25662120",
+      "url": "https://doi.org/10.5281/zenodo.25662120",
+      "type": "preprint",
+      "concepts": [
+        "Pedestrian",
+        "Trajectory",
+        "Baseline (sea)",
+        "Computer science",
+        "Pedestrian crossing",
+        "Gait"
+      ],
+      "topics": [
+        "evaluation"
+      ],
+      "matched_terms": [
+        "benchmark",
+        "agent"
+      ],
+      "score": 0.64,
+      "score_parts": {
+        "recency": 0.867,
+        "citations": 0.0,
+        "topic_fit": 1.0
+      },
+      "is_new": true,
+      "age_days": 2
     },
     {
       "id": "W7254789723",
@@ -642,14 +1422,14 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7165567351",
@@ -681,69 +1461,21 @@
         "Documentation"
       ],
       "topics": [
-        "rag",
-        "evaluation"
+        "rag"
       ],
       "matched_terms": [
         "retrieval",
         "augmented",
-        "generation",
-        "benchmark",
-        "language model"
+        "generation"
       ],
-      "score": 0.64,
+      "score": 0.613,
       "score_parts": {
-        "recency": 0.867,
+        "recency": 0.807,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7170168093",
-      "title": "MV-Bench: Benchmarking Multimodal Large Language Models for Coordinated Multi-View Interface Construction",
-      "abstract": "Multimodal large language models (MLLMs) are increasingly expected to automate visualization development by generating code directly from visual designs. However, existing evaluations focus on single-chart generation, overlooking coordinated multi-view interface construction, a practically demanding task that requires jointly managing data semantics, multi-view coordination, and interactive logic. As a result, MLLMs' capabilities in this area remain largely unexamined, while the field also lacks a dedicated benchmark for systematic assessment. To address this gap, we introduce MV-Bench, the first benchmark for evaluating MLLMs on coordinated multi-view interface construction. Rather than relying on incomplete or inconsistent open-source implementations, we leverage Tableau workbook files as a principled source of ground-truth, as they explicitly encode data bindings, visual mappings, and interactions. We develop a multi-stage pipeline that converts these specifications into executable web-based interfaces via structured intermediate representations. Using this pipeline, we construct 92 base interfaces and systematically recombine them across chart types, datasets, and interaction patterns, producing 1,048 verified benchmark instances with executable code, rendered interfaces, datasets, and interaction annotations. Using MV-Bench, we evaluate five state-of-the-art MLLMs, queried under a single-pass setting, across metrics measuring visual fidelity, data binding correctness, and interaction completeness. While the strongest model achieves 75.45% accuracy in visual layout reproduction, performance drops sharply to 21.71% on data binding and 11.68% on interaction completeness. These results demonstrate that current MLLMs can reproduce visual appearance but remain fundamentally limited in generating the data semantics and interactive logic required by coordinated multi-view interfaces. Further experiments with iterative refinement improve code executability but do not substantially narrow the gap in data binding and interaction generation.",
-      "authors": [
-        "Yue Zhao",
-        "Hongxu Liu",
-        "Feiyu Wang",
-        "Xiaoyu Yang",
-        "Tong Ge",
-        "Zhen Yang",
-        "Chao Wang",
-        "Qiong Zeng"
-      ],
-      "author_count": 8,
-      "venue": "IEEE Transactions on Visualization and Computer Graphics",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.1109/tvcg.2026.3767870",
-      "url": "https://doi.org/10.1109/tvcg.2026.3767870",
-      "type": "article",
-      "concepts": [
-        "Computer science",
-        "Executable",
-        "Benchmark (surveying)",
-        "Interface (matter)",
-        "Benchmarking",
-        "Programming language"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "benchmark",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "W7254172875",
@@ -769,62 +1501,21 @@
         "Deep learning"
       ],
       "topics": [
-        "rag",
-        "evaluation"
+        "rag"
       ],
       "matched_terms": [
         "retrieval",
         "augmented",
-        "generation",
-        "benchmark",
-        "language model"
+        "generation"
       ],
-      "score": 0.64,
+      "score": 0.613,
       "score_parts": {
-        "recency": 0.867,
+        "recency": 0.807,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254442443",
-      "title": "Conditional Miniaturization of Foundation Embedding Models: Fixed-Budget Ridge Distillation, Online Prototype Heads, and Selective Tool Triage",
-      "abstract": "We study conditional miniaturization of foundation embeddings for tool routing: what survives fixed-megabyte linear distillation, when prototype priors help, and where conformal triage fails. ArcGate distills subwords, words, and pairs into an 8.28 MiB cuckoo table (.arcx) with tenant overlays (.arcd), online zero-sum LiveHead, and conformal triage (DIRECT, SHORTLIST, ABSTAIN). On 819 ToolRet groups (K <= 3,794), ArcGate(Harrier-27B) reaches 44.00% schema-only and 47.59% query-adapted Recall@16 (29.87%/30.89% NDCG@10) in 39.69-43.15 us median Xeon latency, vs. 47.95% (34.39%) and 56.96% (39.48%) for unadapted GPU BGE-M3 hybrid and Harrier-27B. Twenty prespecified tests (12 rejections) and controls yield four findings. First, subwords and pairs interact positively on ToolRet NDCG@10 yet negatively on 1-shot classification (30k-uncapped), while Procrustes consensus with a whitened 30B LLM lifts accuracy. Second, prototype anchoring aids 1-shot onboarding on fine-grained catalogs (K >= 50) while degrading coarse categories. Third, random auditing holds marginal wrong-DIRECT error at 1.65% (<= 1.90% nominal; 22.49% bypass), whereas parameter guards leave 20/94 (21.3%) conditional error. Fourth, in 12-shot in-domain Cell C3, ArcGate adds +214 (Qwen3-8B) and +132 (Muse-30B) in-scope hits over zero-shot All-Tools (+205/+160 shortlisted) while raising out-of-scope false calls (1 -> 15/300, 13 -> 74/300), and purging held-out-class texts reverses observed energy vs. prototype rejection rates.",
-      "authors": [
-        "Tatsukichi Yamashita"
-      ],
-      "author_count": 1,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25628752",
-      "url": "https://doi.org/10.5281/zenodo.25628752",
-      "type": "preprint",
-      "concepts": [
-        "Computer science",
-        "Calculator",
-        "Softmax function",
-        "Triage",
-        "Machine learning",
-        "Miniaturization"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "conformal",
-        "llm"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "W7254462934",
@@ -856,786 +1547,21 @@
         "Production (economics)"
       ],
       "topics": [
-        "rag",
-        "evaluation"
+        "rag"
       ],
       "matched_terms": [
         "retrieval",
         "augmented",
-        "generation",
-        "evaluation",
-        "language model"
+        "generation"
       ],
-      "score": 0.64,
+      "score": 0.613,
       "score_parts": {
-        "recency": 0.867,
+        "recency": 0.807,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254470301",
-      "title": "Metacalibration of Artificial Intelligence Systems in Multistage Learning and Parameter Editing. Modeling Error Propagation Across Supervisory Systems, Diagnostic Instruments, and Target Language Models",
-      "abstract": "This 410-page interdisciplinary research monograph presents a comprehensive investigation of the metacalibration of artificial intelligence systems, defined as the independent design, optimization, and validation of instruments responsible for supervising, evaluating, and modifying other AI models. The central research problem concerns error propagation across multiple levels of algorithmic supervision, reward models, verifiers, diagnostic instruments, and target language models. The study examines higher-order parameter and weight engineering, parameter-space geometry, mathematical optimization, preference learning, knowledge editing, hypernetworks, mechanistic interpretability, model adaptation, compression, and the stability of knowledge representations. Particular attention is devoted to the role of human metacognition and expert knowledge in designing supervisory systems, identifying cognitive biases, detecting undesirable dependencies, and improving the reliability of artificial intelligence reasoning. The monograph combines a technical literature review with a descriptive reanalysis of 73 paired calibration results from four scientific publications and 21 deterministic computational experiments. Temperature scaling reduced reported calibration error in 61 cases and increased it in 12. The mean reduction was 2.0125 percentage points under equal observation weighting and 2.5234 percentage points under equal publication weighting. An integral component of the study consists of 12 original research hypotheses formulated by Brian Nielsen, addressing metacalibration, algorithmic supervision, error transfer, expert knowledge, and technological and institutional dependencies. The research also investigates the economic, epistemological, neurocognitive, ethical, and societal consequences of artificial intelligence governance, including computational resource allocation, model routing, token accounting, service restrictions, information asymmetry, and the preservation of human cognitive autonomy. The publication includes 30 research objectives, 10 tests of service restrictions, mathematical derivations, computational experiments, comparative analyses, scientific diagrams, audit scenarios, a descriptive meta-analysis, an interdisciplinary metasynthesis, and extensive bibliographic documentation. The methodological framework distinguishes demonstrated empirical effects, computational findings, original research hypotheses, and claims requiring further independent verification. Author: Brian Nielsen ORCID: 0009-0002-4914-354X Research affiliations: Quantum Multiverse Restart (QMR) and Nielsen Mitochondrial Research Initiative (NMRI). Publication date: December 23, 2026. Publication status: Research monograph — preprint, version 1.0. Language: English.",
-      "authors": [
-        "Brian Nielsen"
-      ],
-      "author_count": 1,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25618263",
-      "url": "https://doi.org/10.5281/zenodo.25618263",
-      "type": "preprint",
-      "concepts": [
-        "Computer science",
-        "Artificial intelligence",
-        "Weighting",
-        "Machine learning",
-        "Reliability (semiconductor)",
-        "Computational model"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254667693",
-      "title": "Applications of Probability Density Functions to Next-Generation Nursing: Stochastic Modeling, Clinical Decision Support, and Precision Care Architectures",
-      "abstract": "Modern nursing practice experiences significant changes in epistemological foundations of nursing practice , from deterministic and rule-based to probabilistic and data-driven precision care. Central role in these changes is the concept of probability density function (PDF) that describes the likelihood of physiological states, temporal clinical events, and resource demand over continuous time. In this work, we present a theory and application of continuous PDFs in next-generation nursing informatics, clinical decision support systems (CDSS), physiological telemetry, survival modeling, and acuity-adaptive workforce allocation. In contrast to treating physiological states as point estimates, continuous density estimation will allow quantifying clinical uncertainty, set alarm thresholds, and modeling non-linear physiological dynamics. In our work, through rigorous mathematical formulations (Gaussian process posteriors, Weibull and log-normal time-to-event densities, Erlang-C and queueing distributions, and distribution-free conformal prediction intervals), we demonstrate how density-based reasoning may mitigate alarm fatigue, improve the timely detection of sepsis and cardiopulmonary decompensation, and improve nursing staffing ratios. Finally, we consider key theoretical challenges: non-stationarity under active nursing intervention, informative censoring in electronic health records, demographic fairness and tails, and stochastic differential equation modeling for digital twins.",
-      "authors": [
-        "Ismail A Mageed"
-      ],
-      "author_count": 1,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25616559",
-      "url": "https://doi.org/10.5281/zenodo.25616559",
-      "type": "preprint",
-      "concepts": [
-        "Computer science",
-        "Probabilistic logic",
-        "Staffing",
-        "Probability density function",
-        "Key (lock)",
-        "Process (computing)"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "uncertainty",
-        "prediction"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254436216",
-      "title": "Digital Mapping of Soil Health Indicators Using SCORPAN Environmental Covariates and Machine Learning in Central India",
-      "abstract": "Purpose: This study examined whether Soil Health Card observations, combined with SCORPAN environmental covariates, could support digital mapping of 12 soil health indicators on a nominal 100 m grid across Madhya Pradesh, India. It also compared three tree-based machine-learning algorithms. Methods: The analysis used 146,480 georeferenced soil observations and thirty-one environmental covariates, processed in Google Earth Engine. Classification and regression trees (CART), random forest (RF), and gradient tree boosting (GTB) were evaluated with random and spatial-block cross-validation; 90% prediction intervals were derived by conformal prediction, and covariate contributions were assessed by grouped permutation importance. Results: RF achieved the highest R2 (0.28–0.60) under random cross-validation, and under spatial-block cross-validation the highest R2 was 0.11–0.24, and GTB and RF could not be distinguished for seven of the 12 properties; GTB was more accurate than RF for Mn and, less robustly, for OC. The prediction intervals achieved near-nominal coverage in spatial-block validation (0.88–0.90). Predictions were driven mainly by long-term climate, then by relief, the remote sensing data from 2022 to 2023 and lithology. Conclusions: Large Soil Health Card datasets can support exploratory statewide mapping and the identification of regional patterns in soil properties.",
-      "authors": [
-        "Soumik Das",
-        "Nishant Kumar Sinha",
-        "Jitendra Kumar",
-        "Dhiraj Kumar",
-        "Priyanshu Kumar",
-        "Alka Rani",
-        "Saheed Garnaik",
-        "Bhumika Mohanty"
-      ],
-      "author_count": 16,
-      "venue": "Soil Systems",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.3390/soilsystems0004572836",
-      "url": "https://doi.org/10.3390/soilsystems0004572836",
-      "type": "article",
-      "concepts": [
-        "Random forest",
-        "Digital soil mapping",
-        "Covariate",
-        "Decision tree",
-        "Identification (biology)",
-        "Support vector machine"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "conformal",
-        "prediction"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254501003",
-      "title": "Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction",
-      "abstract": "Accurate Remaining Useful Life (RUL) prediction for aeroengines is challenged by operating-condition variability and unreliable uncertainty estimates. This work presents Transformer+, a compact regime-aware framework integrating K-means-based regime-wise normalization, learned regime embeddings, squeeze-and-excitation channel gating, local convolution, and Monte Carlo (MC) dropout. The framework is evaluated on all 707 official test engines of the four subsets of the NASA Commercial Modular Aero-Propulsion System Simulation dataset, using a 125-cycle RUL cap and hyperparameters selected on training-engine validation data only. A five-seed ensemble achieves Root Mean Square Error (RMSE) values of 13.73, 12.82, 13.42, and 14.31 cycles on FD001–FD004, respectively, with 30k–384k parameters per constituent network. Component-wise ablations and sensitivity analyses show that explicit regime conditioning improves predictive accuracy and training stability on the multi-condition subsets. After equal-budget hyperparameter retuning, removing both explicit regime-conditioning mechanisms increases the RMSE by 5.03 and 3.14 cycles on FD002 and FD004, respectively. Regime-wise normalization remains beneficial for the tested cluster counts (K = 4, 6, 9, and 12) and interaction-feature configurations, while learned embeddings generally provide limited additional benefit when this normalization is used. Raw MC dropout intervals are overconfident; conformal-style calibration on held-out training engines achieves 94–97% empirical coverage for nominal 95% intervals, although the intervals remain wide (about 60–67 cycles) and no formal finite-sample coverage guarantee is established. The findings clarify the role of regime conditioning in uncertainty-aware turbofan RUL prediction.",
-      "authors": [
-        "Kashif Khan",
-        "Mahadi Miraz"
-      ],
-      "author_count": 2,
-      "venue": "International Journal of Prognostics and Health Management",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.36001/ijphm.2026.v17i2.5083",
-      "url": "https://doi.org/10.36001/ijphm.2026.v17i2.5083",
-      "type": "article",
-      "concepts": [
-        "Turbofan",
-        "Monte Carlo method",
-        "Normalization (sociology)",
-        "Hyperparameter",
-        "Computer science",
-        "Mean squared error"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "transformer"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254517077",
-      "title": "Latent Conditional Flow-Matching Diffusion Transformer for Continuous-Time Probabilistic Weather Forecasting",
-      "abstract": "Deep learning has emerged as a high-speed, data-driven alternative to traditional Numerical Weather Prediction (NWP). Despite rapid progress, two fundamental limitations persist across standard meteorological deep learning pipelines: (1) deterministic regression models trained under squared-error (L2) objectives collapse multimodal, chaotic atmospheric futures into physically invalid blurry averages, and (2) discrete-step autoregressive architectures are locked to fixed clock increments (such as 6-hour or 12-hour jumps) and cannot be queried smoothly at arbitrary continuous timestamps. This thesis presents the complete mathematical theory, architectural design, and regional implementation of a Latent Conditional Flow-Matching Diffusion Transformer (Latent Flow-DiT) tailored for single-GPU probabilistic weather forecasting over the Indian subcontinent (6°N–38°N, 68°E–100°E). We first survey the contemporary weather forecasting landscape—spanning deterministic graph and transformer models, spatial neural operators, continuous-time differential equations, and generative ensemble models—and prove formally why L2 regression induces conditional mean collapse. We then prove why physical-time Neural Ordinary Differential Equations (Neural ODEs) cannot branch from a single observed present state into a multimodal distribution, and show how Optimal Transport Conditional Flow Matching (OT-CFM) over an auxiliary Gaussian base measure resolves this singularity cleanly. Architecturally, we decompose the system into two stages: a 4× spatially compressing Variational Autoencoder (WeatherVAE) with bilinear upsampling and empirical variance calibration, coupled with a Conditional Diffusion Transformer (FlowDiT) incorporating Dual-Time adaLN-Zero modulation for auxiliary flow time s ∈ [0, 1] and continuous physical lead time ΔT ∈ ℝ+, QK-Norm Self-Attention, and Historical Cross-Attention. We detail the complete PyTorch codebase, automated Google Colab T4 GPU training across both the 400-frame rapid prototype (checkpoints_400/) and the 2-year ECMWF ERA5 India dataset (checkpoints/), interactive Gradio deployment, probabilistic evaluation metrics, system limitations, and a pre-wired Phase 2 Physics-Informed Neural Network (PINN) extension.",
-      "authors": [
-        "Sagnik Ghosh"
-      ],
-      "author_count": 1,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25629261",
-      "url": "https://doi.org/10.5281/zenodo.25629261",
-      "type": "dissertation",
-      "concepts": [
-        "Computer science",
-        "Probabilistic logic",
-        "Artificial intelligence",
-        "Deep learning",
-        "Autoregressive model",
-        "Algorithm"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "transformer"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254555104",
-      "title": "TrustPath: A Multi-Agent Evidence-Guided Framework for Explainable and Reliable Histopathological Cancer Diagnosis",
-      "abstract": "The increasing adoption of foundation models in computational pathology has improved the representation and classification of whole-slide images (WSIs). However, existing approaches primarily focus on predictive performance and provide limited mechanisms for identifying diagnostic evidence, verifying decisions, and quantifying reliability. This study proposes TrustPath, a multi-agent evidence-guided framework for explainable and reliable histopathological cancer diagnosis. Instead of treating diagnosis as a single-stage classification task, TrustPath formulates it as a structured and verifiable reasoning process involving complementary specialized agents. Virchow2 representations are first analyzed by a ROI Discovery Agent, which identifies diagnostically informative regions based on morphological importance, spatial consistency, semantic similarity, and local uncertainty. A Morphological Evidence Agent then converts selected regions into structured histomorphological evidence, while Evidence Memory integrates complementary evidence across regions. A Self-Verification Agent reassesses the consistency between the preliminary diagnosis and accumulated evidence, and a Reliability Assessment Agent combines predictive confidence, evidence consistency, and verification outcomes to estimate decision reliability. TrustPath was evaluated on the CAMELYON16, CAMELYON17, and PANDA benchmark datasets. The framework achieved a mean classification accuracy of 97.8%, outperforming PathFinder (97.0%) and the Virchow2 backbone (96.3%). Reliability analyses yielded an average Reliability Index of 0.982, Expected Calibration Error of 0.021, and Brier Score of 0.041. Ablation studies confirmed the complementary contributions of the proposed components. Overall, TrustPath extends foundation-model-based pathology beyond prediction by integrating diagnostic regions, morphological evidence, decision verification, and reliability estimation into a unified and transparent framework.",
-      "authors": [
-        "Sibel Barın Özkan"
-      ],
-      "author_count": 1,
-      "venue": "Kastamonu University Journal of Engineering and Sciences",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.55385/kastamonujes.2033024",
-      "url": "https://doi.org/10.55385/kastamonujes.2033024",
-      "type": "article",
-      "concepts": [
-        "Reliability (semiconductor)",
-        "Computer science",
-        "Benchmark (surveying)",
-        "Artificial intelligence",
-        "Brier score",
-        "Machine learning"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "prediction"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254594144",
-      "title": "SyntheFormer: Synthesizability Prediction of Crystalline Structures with Structure-Aware Feature Learning and Uncertainty Quantification",
-      "abstract": "Code for SyntheFormer, a positive-unlabeled framework that predicts the synthesizability of inorganic crystals from their structure. It combines the Fourier-transformed crystal properties (FTCP) representation with six structure-aware feature-extraction pathways, Random Forest feature selection and a compact multilayer perceptron classifier with dual- and triple-threshold calibration. The repository contains the scripts for dataset construction (Materials Project and ICSD cross-referencing and chronological splitting), feature extraction, model training and threshold optimization. The FTCP data and the chronological training, validation and test splits are available at https://huggingface.co/datasets/danial199472/FTCP_Synth. License: INQUIRE Lab Academic Research License (Version 1.0), noncommercial academic research use only; see the LICENSE file. This project is the subject of a U.S. patent filing; no patent license is granted.",
-      "authors": [
-        "Danial Ebrahimzadeh",
-        "Safura Sharifi",
-        "Yaser Mike Banad"
-      ],
-      "author_count": 3,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25627096",
-      "url": "https://doi.org/10.5281/zenodo.25627096",
-      "type": "software",
-      "concepts": [
-        "Artificial intelligence",
-        "Computer science",
-        "Random forest",
-        "Classifier (UML)",
-        "Feature selection",
-        "Feature (linguistics)"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "classifier"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254594661",
-      "title": "UCAF-Net: Uncertainty-Calibrated Adaptive Fusion of Visual and OCR-Derived Evidence for Robust Heterogeneous Content Routing",
-      "abstract": "Automated content routing in enterprise Digital Asset Management (DAM) systems faces challenges arising from visual degradation, unreliable textual evidence, and overconfident predictions. This study proposes UCAF-Net, an uncertainty-aware multimodal framework for classifying documents into five categories: painting, photo, schematics, sketch, and text. The framework integrates MobileNetV3-Small visual features, optical character recognition (OCR)-derived textual evidence, adaptive multimodal fusion, post-hoc temperature scaling, and confidence-based selective prediction. A duplicate-aware, group-disjoint dataset comprising 16,455 images was partitioned into training, validation, and locked-test subsets. On 2,468 locked-test images, UCAF-Net achieved a Macro-F1 of 0.959511, compared with 0.962894 for the visual baseline, with no statistically significant difference (p = 0.1400). Temperature scaling reduced the Expected Calibration Error (ECE) from 0.017070 to 0.007233. When OCR evidence was unavailable, the visual-only fallback maintained a Macro-F1 of 0.956727. Under four controlled visual corruption scenarios involving 432 samples, UCAF-Net achieved a mean Macro-F1 Robustness Area Under the Curve (RAUC) of 0.971539. Furthermore, selective prediction achieved zero observed selective risk at 55% coverage. These findings demonstrate the potential of UCAF-Net to support reliable automated document routing and confidence-based human review under varying input conditions.",
-      "authors": [
-        "Muhammad Ramadhan Nafis Athaya",
-        "Kusnawi"
-      ],
-      "author_count": 2,
-      "venue": "Journal of Information Systems and Informatics",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.63158/journalisi.v8i6.1943",
-      "url": "https://doi.org/10.63158/journalisi.v8i6.1943",
-      "type": "article",
-      "concepts": [
-        "Computer science",
-        "Robustness (evolution)",
-        "Artificial intelligence",
-        "Adaptive routing",
-        "Data mining",
-        "Routing (electronic design automation)"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibrated",
-        "prediction"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254611866",
-      "title": "Vȳoräelune II - Recovering Hidden Computational Capabilities in Frozen Neural Networks Through Binary Behavioral Identification, Exact Symmetry Resolution and Depth-Unbounded Rule Extraction Without Retraining",
-      "abstract": "Vȳoräelune II investigates whether artificial intelligence systems possess computational capabilities substantially exceeding those expressed through their ordinary inference mechanisms, and whether such capabilities can be recovered, stabilized and systematically reused without modifying the original learned parameters. The research develops a mathematical and computational framework for identifying latent computational structure through restricted behavioral observations, resolving hidden ambiguities and converting unreliable intermediate neural representations into reusable computational states capable of supporting arbitrarily deep composition under explicitly defined conditions. Its central hypothesis is that some apparent limitations of artificial intelligence arise from the progressive degradation, misidentification or unstable propagation of intermediate computational states, even when the underlying system has already acquired much of the information necessary to perform the individual operations correctly. This distinction has potentially significant implications for neural computation, mechanistic interpretability, inference-time intelligence enhancement, automated algorithm discovery, reasoning reliability and the development of more computationally efficient artificial intelligence architectures. 1. Mathematical foundation - Hidden computation and binary invisibility Vȳoräelune II extends the investigation of binary invisibility introduced in Mioréva III and subsequently developed in Vȳoräelune I. The present work establishes a new mathematical characterization of computational ambiguity under restricted observations of compositional systems. It demonstrates that two genuinely different computational laws can produce identical observable answers across an unlimited family of experiments, including expressions of arbitrarily large balanced depth, while remaining distinguishable through carefully selected asymmetric compositions. The principal mathematical contributions include: An exact characterization of the computational laws compatible with binary observations of perfect trees through height two. A permutation-group formulation of hidden computational ambiguity. A descending subgroup construction determining precisely which ambiguities survive increasingly deep observations. An exact finite identification cutoff for the investigated system class. A linear-order worst-case depth characterization, combining an explicit late-disagreement construction with the classical symmetric-group chain-length theorem. An optimal mixed-depth interrogation theorem relating the minimum number of additional behavioral profiles to the base size of a permutation group. Explicit constructions separating unlimited observational agreement from complete functional equivalence. Sufficient mathematical conditions for reliable identification under imperfect binary observations. Exact impossibility results establishing when additional observations of the same restricted type cannot recover the missing computational distinctions. Under the stated assumptions, observations involving expressions containing at most four leaves can determine an entire computational law up to a precisely characterized symmetry group. When the remaining symmetry is trivial, this information is sufficient to determine the correct evaluation of expressions of arbitrary finite depth and shape. 2. Behavioral identification and computational capability recovery The research introduces a simple underlying computational principle. An intermediate result can be identified through the collection of behaviors it produces under subsequent operations. Once its computational meaning has been recovered, it can be represented by a stable and reusable equivalent. The framework develops three complementary implementations of this principle. Binary behavioral rule extraction A black-box procedure reconstructs discrete compositional rules using predicted binary answers to short expressions. The extraction mechanism requires neither intermediate semantic labels nor access to the original neural network's internal parameters. The recovered computational structure can subsequently evaluate substantially deeper expressions without repeatedly invoking the original neural recursion. One-coordinate recurrent stabilization A frozen recurrent neural network is calibrated using short behavioral continuations. Representative internal activations are identified, and a single selected hidden coordinate, together with a finite collection of thresholds, determines the appropriate representative following each computational transition. This enables repeated stabilization of the original neural computation while preserving its learned transition parameters and output classifier. Phase-specific cross-attention correction A separate mechanism identifies latent correspondences between learned query, key, value and output representations through assignment optimization and mathematically constrained additive corrections. The intervention distinguishes initial retrieval from subsequent computational transitions, allowing a single change of operating regime to resolve certain incompatibilities that cannot be corrected by any shared additive key bias within the investigated hard-attention family. 3. Experimental results The research includes extensive computational experiments involving independently trained recursive neural networks, recurrent neural networks and recurrent cross-attention systems, followed by frozen-model interventions, controlled comparisons and independent mathematical verification. Experimental task Original accuracy Enhanced accuracy Improvement Nested binary computation with 256 leaves, 48 new laws 54.90% 99.09% +44.19 pp Sequential composition with 127 operations, 48 new laws 64.42% 99.19% +34.77 pp Random finite-state tracking over 256 steps 52.07% 97.86% +45.79 pp Recurrent computation across 128 confirmation networks 51.71% 93.11% +41.40 pp Cross-attention over 64 consecutive retrieval operations 1.65% 72.31% +70.67 pp Cross-attention transfer to an 80-symbol system 0.98% 66.16% +65.18 pp These improvements were obtained without additional gradient-based optimization of the frozen models during capability recovery. The intervention mechanisms introduce calibration, structural assumptions and additional computational procedures. Their resulting performance therefore measures the combined capability of the frozen model and the recovery mechanism. 4. Mathematical verification beyond finite benchmark testing A central feature of Vȳoräelune II is the use of exact mathematical verification extending beyond empirical accuracy measurements on finite test sets. The investigation establishes the following results within the specified experimental systems. 47 of 48 newly generated small computational laws were recovered with exact functional equivalence over every finite expression. 86 of 88 computational laws across the original and transfer cohorts were recovered exactly using the binary behavioral procedure. An exploratory structural error-correction mechanism increased this result to 88 of 88, subject to an additional assumption concerning the underlying operation tables. 150 of 176 recurrent controllers passed exact verification for every nonempty input sequence of arbitrary length. 9 of 16 confirmation cross-attention networks achieved certified correctness over every valid nonempty dictionary chain under the calibrated hard-routing mechanism. 193,536 individual attention-margin comparisons were verified through exact integer arithmetic. 745,472 stored attention predictions were independently replayed. Exhaustive enumeration, randomized property testing, direct product constructions and explicit counterexample generation were used to investigate the mathematical claims. The verification framework distinguishes empirical generalization from exact functional equivalence, enabling certain recovered computational capabilities to be certified independently of any finite maximum evaluation depth. 5. A formally demonstrated limitation of static neural intervention One of the most significant computational findings concerns a trained cross-attention network for which the desired local retrieval decisions generate a mathematically inconsistent cycle of constraints under every shared additive key bias. The research establishes that no such static intervention, combined with the specified hard-selection mechanism and fixed state-only decoder, can correctly solve all two-step full-dictionary compositions for that network. A phase-specific intervention successfully resolves the incompatibility and establishes correct computation for arbitrary valid composition lengths. This provides a concrete trained-network example in which changing the intervention regime is mathematically necessary within a precisely defined family of available controls. The result connects the earlier mathematical investigation of binary invisibility with an experimentally realized neural computation. 6. Exact mathematical characterization of error accumulation The research additionally derives an analytical expression describing the propagation of local retrieval errors through repeated compositions of independently sampled uniform permutation dictionaries. For an alphabet of size \\(m\\), local correspondence accuracies \\(s_0,s_1,s_2\\), and composition length \\(t\\), define \\[ \\rho(s)=\\frac{ms-1}{m-1}. \\] The expected accuracy of the investigated deterministic routing system is \\[ \\mathcal{A}(t)= \\frac{1}{m} + \\left(1-\\frac{1}{m}\\right) \\rho(s_0)\\rho(s_1)^{t-1}\\rho(s_2). \\] This result quantitatively demonstrates how extremely small local computational defects can produce severe degradation over extended reasoning trajectories. For example, within the specified 64-symbol setting, a single incorrect interior corr",
-      "authors": [
-        "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki",
-        "Maciej Nowicki"
-      ],
-      "author_count": 2,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25637504",
-      "url": "https://doi.org/10.5281/zenodo.25637504",
-      "type": "article",
-      "concepts": [
-        "Computational complexity theory",
-        "Computer science",
-        "Artificial intelligence",
-        "Binary number",
-        "Computation",
-        "Artificial neural network"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibrated",
-        "neural"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254634643",
-      "title": "OPEN-SET CLASSIFICATION MODELS AND METHODS FOR DETECTING UNKNOWN PATHOLOGIES IN MEDICAL IMAGES",
-      "abstract": "Diagnostic neural networks for medical images assign one of the known diagnoses to every input, including images with pathologies that were absent from the training data. The aim of the study is to develop a set of models and methods that turn a multi-label classifier of chest radiographs into an open-set diagnostic module capable of recognising known pathologies, rejecting unknown and unreliable cases and preparing them for learning. First, a model of pre-processing, quality control and standardisation is developed, in which an integral quality index built from exposure, sharpness, field-of-view and projection indicators filters out unsuitable images before diagnosis. Second, a hybrid convolutional–transformer multi-label classification model is proposed, trained with an asymmetric loss and a prototype compactness term so that its feature space is suitable for distance-based reasoning. Third, a method for detecting unknown pathologies is developed that fuses a multi-label energy score with global and token-level (local) Mahalanobis distances, which targets near-out-of-distribution cases where the unknown pathology occupies a small region of an otherwise normal image. Fourth, a reliability model based on per-label calibration and Monte Carlo dropout uncertainty, together with a three-way rejection rule (accept, defer, unknown), is formulated as a selective classification problem with a target risk. Fifth, a method for discovering new pathology classes by density-based clustering of rejected cases with physician confirmation is proposed. An experimental protocol on public chest radiograph datasets is described. Keywords: chest radiograph, open-set recognition, out-of-distribution detection, energy score, Mahalanobis distance, uncertainty estimation, selective classification, novel class discovery.",
-      "authors": [
-        "Zarnigor Fayzullayeva"
-      ],
-      "author_count": 1,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25628546",
-      "url": "https://doi.org/10.5281/zenodo.25628546",
-      "type": "article",
-      "concepts": [
-        "Mahalanobis distance",
-        "Artificial intelligence",
-        "Medical diagnosis",
-        "Pattern recognition (psychology)",
-        "Chest radiograph",
-        "Computer science"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "calibration",
-        "transformer"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254638601",
-      "title": "Towards state-of-health estimation of lithium-ion batteries: a physics-informed evidential neural network for reliable uncertainty quantification",
-      "abstract": "",
-      "authors": [
-        "Junhao Zhang",
-        "Yong Zhao",
-        "Xingang Wang",
-        "Wenyi Du",
-        "Long Zhou",
-        "Sihai Guan"
-      ],
-      "author_count": 6,
-      "venue": "Sustainable Energy Technologies and Assessments",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.1016/j.seta.2026.105774",
-      "url": "https://doi.org/10.1016/j.seta.2026.105774",
-      "type": "article",
-      "concepts": [
-        "Calibration",
-        "Uncertainty quantification",
-        "Computer science",
-        "Battery (electricity)",
-        "Artificial neural network",
-        "Measurement uncertainty"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "uncertainty",
-        "neural"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254638655",
-      "title": "SELF-SUPERVISED AUTOENCODER REPRESENTATIONS FOR CARDIOVASCULAR DISEASE PREDICTION",
-      "abstract": "Models for cardiovascular disease (CVD) prediction are usually compared on accuracy alone, although clinical use also requires reliable probabilities and a way to recognize doubtful cases. This study compares three classifiers built on one self-supervised representation framework. A denoising autoencoder was trained without labels on a public heart disease dataset of 1,025 records, and its frozen encoder supplied latent features to logistic regression (LR), a support vector machine (SVM) with a radial basis function kernel, and a Monte Carlo (MC) dropout neural network. On 154 held-out records, the SVM reached 96.75% accuracy, 100% precision, 93.67% recall, an area under the ROC curve (AUC) of 0.9917, and a Brier score of 0.0317. The MC dropout network reached 93.51% accuracy (AUC 0.9759, Brier score 0.0511) and LR 85.71% (AUC 0.9197, Brier score 0.1163). When predictions with uncertainty above 0.15 were deferred, accuracy on the retained cases rose to 97.79%, 94.93%, and 89.83% for the SVM, MC dropout network, and LR, with 11.7%, 10.4%, and 23.4% of cases deferred. The SVM gave the best discrimination and probability quality, the MC dropout network added separate epistemic and aleatoric estimates, and LR remained the simplest model. Published audits report that 723 of the 1,025 records are exact duplicates, so these results are likely to be optimistic. Evaluation on unique patients and external cohorts is needed before clinical use.",
-      "authors": [
-        "Muhammad Farooq",
-        "Hammad Hassan Gillani",
-        "Muhammad Abdullah Sandhu",
-        "Muhammad Ali Qureshi",
-        "Syed Saeed Jaffer",
-        "Muhammad Faheem Mushtaq"
-      ],
-      "author_count": 6,
-      "venue": "International Journal of Advanced Research",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.84066/ijarv3i8i2026353",
-      "url": "https://doi.org/10.84066/ijarv3i8i2026353",
-      "type": "article",
-      "concepts": [
-        "Brier score",
-        "Autoencoder",
-        "Support vector machine",
-        "Dropout (neural networks)",
-        "Artificial intelligence",
-        "Logistic regression"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "uncertainty",
-        "neural"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254638844",
-      "title": "Spatially grouped machine learning for Sentinel-2-based sago palm mapping: Model performance, predictor redundancy, and spatial disagreement",
-      "abstract": "Reliable mapping of sago stands is challenging in heterogeneous landscapes where other vegetation types exhibit similar spectral responses. This study compared support vector machine (SVM), random forest (RF), and gradient tree boosting (GTB) for binary sago stand mapping in the Arui watershed, West Papua, Indonesia, using 18 predictors derived from Sentinel-2 imagery and topographic data. This study represents the first application in Eastern Indonesia of Sentinel-2 imagery combined with SVM, RF, and GTB specifically for mapping sago palm stands across a watershed. Model selection used 1,934 pixels from 30 locations, with fivefold location-grouped validation applied consistently across algorithms. Predictor dependence was examined using permutation importance and fixed-parameter ablation, while additional analyses assessed location-allocation sensitivity, reference-label revisions, and spatial agreement among classification maps. SVM achieved the highest mean development F1 of 94.10%, followed by GTB (90.04%) and RF (88.55%), although its historical-test F1 was lower at 86.96%. Permuting B6 reduced SVM F1 by 53.39 % points, whereas removing B6 and retraining reduced it by only 1.16 % points, indicating that permutation sensitivity did not represent its unique contribution after retraining. In the map assessment, reference-label revisions increased SVM F1 from 75.00% to 86.27% without changing model predictions. The horizontal co-registration RMSE between Sentinel-2 imagery and the UAV orthomosaic was 9.18 m (0.92 of a 10 m pixel). The SVM map identified 803.57 ha of sago within the common valid area of 22,236.25 ha, while the three models disagreed across 512.65 ha. Together, these analyses show how validation design, predictor redundancy, reference-label sensitivity, and algorithm choice influence the interpretation of machine-learning-based sago distribution maps. However, limited geographic reference coverage, positional uncertainty, and the absence of independent accuracy and area-of-applicability assessments constrain conclusions about watershed-wide mapping accuracy. Mapped areas therefore represent unadjusted pixel-count summaries rather than statistically supported estimates of actual sago area.",
-      "authors": [
-        "Samsul Bachri",
-        "Dorothea Agnes Rampisela",
-        "Risma Neswati",
-        "Andang Suryana Soma"
-      ],
-      "author_count": 4,
-      "venue": "Ecological Engineering & Environmental Technology",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.12912/27197050/242776",
-      "url": "https://doi.org/10.12912/27197050/242776",
-      "type": "article",
-      "concepts": [
-        "Support vector machine",
-        "Artificial intelligence",
-        "Random forest",
-        "Mathematics",
-        "Pattern recognition (psychology)",
-        "Boosting (machine learning)"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "uncertainty",
-        "prediction"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254676096",
-      "title": "Dynamic CAHIC-Focal: No-Sampling Neural Learning for Minority-Aware Biomedical Classification",
-      "abstract": "Dynamic Controlled Adaptive Hybrid Cost Focal Learning (CAHIC-Focal) combines class-frequency weighting, recall feedback, bounded control, and focal loss without resampling training observations. We evaluated 24 model variants on ten benchmarks in a 6,800-task reference run, with eight datasets used for prespecified inference. Mean worst-class recall (WCR) was 0.8283 for Dynamic CAHIC-Focal and 0.8055 for an Adam-trained multilayer perceptron; the paired difference of 0.0229 was not significant after Holm correction (p = 0.125). Subsequent source review identified decimal displacement in 284 Anemic RGB entries and 18 differences in Sex codes. A separate 300-task experiment used source-aligned data, unchanged published labels, and 25 shared splits grouped on predictors excluding hemoglobin (Hb). Dynamic WCR fell from 0.8692 with Hb to 0.6846 without Hb. Without Hb, it exceeded Adam's 0.5154 but remained below adaptive cross-entropy (0.7308) and balanced Random Forest (0.7154). These single-dataset results were not pooled with the reference analysis. Per-class checks showed that unchanged WCR can conceal reduced minority recall. A separate CPU sensitivity study selected identical models under four selection-score weighting schemes on Anemic, whereas historical multi-dataset re-scoring changed some checkpoint choices. The contribution is an auditable analysis of cost weighting, decision adjustment, and feature dependence, not demonstrated general superiority. Source-label uncertainty, unresolved patient linkage, and absent external clinical validation limit application claims. Received: 14 July 2026 | Revised: 13 November 2026 | Accepted: 7 December 2026 Conflicts of Interest The authors declare that they have no conflicts of interest in this work. Data Availability Statement The parent run 5df801ffb6 and the source-aligned Anemic run 367675099734 are available together in the updated Zenodo record https://doi.org/10.5281/zenodo.23429090. This revision supplies one unified Supplementary Information document (S01–S28), a companion data/code archive, and regenerable scientific figures. S01–S25 retain the earlier evidence identities; S26–S28 document the November history re-scoring, separate CPU selection-weight execution, and verification. The R3 archive is identified separately by https://doi.org/10.5281/zenodo.24051584. Both version-specific records are needed; the R3 archive does not replace the parent prediction collections. Raw third-party datasets and participant names are not redistributed. Parent selected-model binaries remain omitted from the public parent package; the Anemic source-aligned return and new coefficient diagnostic retain their selected models. The unified SI distinguishes historical CUDA results, the new CPU execution, and machine-readable full tables. Numerical checks do not validate clinical labels, source permissions, or patient/cohort independence. Author Contribution Statement Adli Abdillah Nababan: Conceptualization, Methodology, Software, Validation, Formal analysis, Writing – original draft, Writing – review and editing, Visualization. Jefri Junifer Pangaribuan: Software, Validation, Data curation, Writing – review and editing. Sutarman: Conceptualization, Methodology, Formal analysis, Writing – review and editing, Supervision. Miftahul Jannah: Validation, Investigation, Data curation, Writing – review and editing.",
-      "authors": [
-        "Adli Abdillah Nababan",
-        "Jefri Junifer Pangaribuan",
-        "Sutarman",
-        "Miftahul Jannah"
-      ],
-      "author_count": 4,
-      "venue": "Journal of Data Science and Intelligent Systems",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.47852/bonviewjdsis620211374",
-      "url": "https://doi.org/10.47852/bonviewjdsis620211374",
-      "type": "article",
-      "concepts": [
-        "Computer science",
-        "Artificial intelligence",
-        "Weighting",
-        "Recall",
-        "Resampling",
-        "Machine learning"
-      ],
-      "topics": [
-        "calibration"
-      ],
-      "matched_terms": [
-        "uncertainty",
-        "neural"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254301276",
-      "title": "Anomaly Detection in the industrial Using Deep Learning Assisted by optimized Algorithm Ensembles: A Comprehensive Review",
-      "abstract": "The increasing complexity of modern industrial manufacturing processes has further emphasized the importance of automated visual anomaly detection (AD) techniques in maintaining product quality and ensuring operational safety. The inability of traditional inspection techniques to meet the requirements of Industry 4.0 has led to the implementation of deep learning-based methodologies. This review presents a comprehensive overview of the latest developments in deep learning-based techniques for automated visual anomaly detection, specifically focusing on memory bank-based PatchCore, knowledge distillation-based EfficientAD, and transformer-based Swin Transformer. Additionally, this review uniquely discusses the implementation of metaheuristic optimization algorithms such as Genetic Algorithm (GA), Particle Swarm Optimization (PSO), Grey Wolf Optimizer (GWO), and Bat Algorithm (BA) to optimize the performance of ensemble-based visual anomaly detection techniques. The review is carried out following international standards such as ISO/IEC 23053:2022, ISO 9001:2015, and ISO 2859-1. The evaluation of the proposed techniques using MVTec AD, MVTec AD2, MVTec LOCO AD, and VisA datasets reveals that although the proposed techniques achieve near-saturated performance (>99%AUROC), the performance of the proposed techniques on MVTec AD2 is less than 60% AU-PRO. This review reveals research gap and suggests possible directions for future research at the intersection of deep learning and metaheuristic optimization.",
-      "authors": [
-        "Noor Saadi Alshawy",
-        "Ismael Hadi Challoob",
-        "Vian Sabeeh"
-      ],
-      "author_count": 3,
-      "venue": "Iraqi Journal for Computers and Informatics",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.25195/ijci.v52i2.834",
-      "url": "https://doi.org/10.25195/ijci.v52i2.834",
-      "type": "article",
-      "concepts": [
-        "Anomaly detection",
-        "Computer science",
-        "Deep learning",
-        "Particle swarm optimization",
-        "Artificial intelligence",
-        "Metaheuristic"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "evaluation",
-        "transformer"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": true,
-      "age_days": 2
-    },
-    {
-      "id": "W7254429050",
-      "title": "Robots on a Rope: Building, Training, Testing and Securing AI Agents, from Transformers to Teams",
-      "abstract": "Robots on a Rope is a textbook on large language models and the AI agents built on top of them. It starts with tokens and the transformer and ends with teams of agents doing real work. It is the second book in the Too Many Robot Cooks series, written by Nagur Shareef Shaik and Teja Krishna Cherukuri. The book follows a robot climbing team up a mountain. Each part is a stage of the climb, and each idea is drawn as a hand-pencilled figure. The math is complete, in the spirit of a university textbook, but every concept is explained in plain language first. What is inside Part I, Language Models (Ch. 1–12): tokenization and embeddings, the transformer, modern LLM blocks (RMSNorm, RoPE, SwiGLU, grouped-query attention, mixture of experts), compute and memory accounting, GPU kernels and parallelism, scaling laws, pretraining data, post-training (SFT, RLHF, DPO), reinforcement learning for reasoning, inference, evaluation, and multimodal models. Part II, The Single Agent (Ch. 13–18): what an agent is, context engineering, tools and protocols such as MCP, retrieval, memory and skills, and planning, patterns and search. Part III, Teams and Systems (Ch. 19–22): multi-agent systems, frameworks, harnesses and observability, reliability, and serving agents efficiently. Part IV, Making Agents Better (Ch. 23–25): data from agent traces, prompt and program optimization, and training agents with SFT and RL. Part V, Trust (Ch. 26–28): evaluating agents and designing benchmarks, graders and LLM judges, and safety, security and privacy. Part VI, Agents at Work (Ch. 29–32): coding agents, computer-use and deep-research agents, proactive agents that work with people, and open problems. Core blocks such as multi-head attention come with breakdown figures and short, tested Python code. Hands-on labs use LangChain and LangGraph and run offline with a scripted model, so no API key is needed. Every chapter ends with key takeaways, further reading and exercises. A full bibliography of 299 references is at the back. 32 chapters, 279 pages, 55 figures, 48 code listings.",
-      "authors": [
-        "Nagur Shareef Shaik",
-        "Teja Krishna Cherukuri"
-      ],
-      "author_count": 2,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25634630",
-      "url": "https://doi.org/10.5281/zenodo.25634630",
-      "type": "book",
-      "concepts": [
-        "Robot",
-        "Computer science",
-        "Transformer",
-        "Artificial intelligence",
-        "Reinforcement learning",
-        "Coding (social sciences)"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "benchmark",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254461419",
-      "title": "When should a language model withhold a hint? A focused survey of feedback in higher education",
-      "abstract": "DescriptionThis dataset accompanies the manuscript “When should a language model withhold a hint? A focused survey of feedback in higher education.” It provides supporting materials for examining the reliability, coverage, and educational implications of large language model (LLM)-generated feedback in higher education. The dataset contains five files:evidence_map.csv – A structured evidence map of 30 scholarly publications, including research findings, evidence locations, and interpretive limitations.operating_points.csv – Published aggregate performance metrics from three programming benchmark datasets, extracted from Phung et al. (2024), https://doi.org/10.1145/3636555.3636846.derived.csv – Recalculated performance indicators, including successful and unsuccessful hint delivery rates, deferral rates, fallback requirements, and cost thresholds.recompute.py – A Python script for independently reproducing the quantitative calculations and sensitivity analyses.README.txt – Documentation of data provenance, variable definitions, computational procedures, and interpretation guidelines. The materials support transparent and reproducible evaluation of selective AI-generated feedback. The quantitative analysis is based on previously published aggregate statistics. No individual-level student records, personally identifiable information, or newly collected human participant data are included.",
-      "authors": [
-        "Chengyu Sun"
-      ],
-      "author_count": 1,
-      "venue": "Figshare",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.6084/m9.figshare.35493790",
-      "url": "https://doi.org/10.6084/m9.figshare.35493790",
-      "type": "dataset",
-      "concepts": [
-        "Computer science",
-        "Higher education",
-        "Documentation",
-        "Language model",
-        "Deferral",
-        "Artificial intelligence"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "benchmark",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254463774",
-      "title": "Six Mirages in Clinical Trial Outcome Prediction: Evaluating Foundation Models, Large Language Models, and Human Genetics with TrialMirageBench",
-      "abstract": "Machine learning models, molecular and protein foundation models, and generative large language models (LLMs) routinely report out-of-sample AUROCs of 0.78–0.95 for clinical trial outcome prediction, yet late-stage clinical attrition remains approximately 85–90%. Here we evaluate trial outcome prediction under leakage-controlled conditions across 4,113 dated human clinical drug–target programs (filtered from 5,093 Open Targets 26.09/ChEMBL records), two public benchmarks—HINT/TOP (2022) and TrialBench (2025, Scientific Data)—end-to-end fine-tuned foundation models (ChemBERTa-2, PubMedBERT), multimodal gated cross-attention, and eight open-weights LLMs spanning 3B to 72B parameters (Qwen2.5-3B/7B/14B/32B/72B-Instruct, Mistral-7B-Instruct-v0.2, BioMistral-7B, and DeepSeek-R1-Distill-Qwen-32B), using transitive Ensembl target-gene separation (CC-0%) and 1,000× cluster-block bootstrapping (p_CC). Sequentially closing six leakage mechanisms lowers retrospective AUROC from 0.9509 to 0.5896 (FULL 4-AXIS) on the 2007–2015 10-year landmark (ALL-LM10, N = 1,356), versus 0.6289 (0.6509 on single-target programs, N = 867) for four-feature therapeutic-area-free human genetics (AX1): (1) post-hoc operational counts, (2) shared target genes across folds, (3) multi-indication look-ahead, (4) pre-2007 era survivorship and asymmetric censoring (driving small-molecule molecular-weight drift from 364 Da in 1970–1999 to 433–463 Da in 2007–2026 and reducing small-molecule RDKit from 0.6305 to 0.4774), (5) native gradient-boosted tree NaN-splitting (inflating chemistry-only RDKit from 0.4774 in small molecules to 0.5465 in mixed-modality cohorts and genetics-free models from 0.5528 to 0.5802 in ALL-LM10 and 0.5713 to 0.6014 in SINGLE-LM10), and (6) protocol-text, entry-phase, and pharmaceutical-code leakage—including entry-phase left-truncation (16.6% approval for Pure Phase I vs 47.5% for Phase II/III–III entry), post-hoc registry updates (hasResults plus update lag yielding 0.7034, p_CC = 0.002), and unredacted development codes (PD 0332991, BAY73-4506, AMG 827) in 71.7% of drug-name-redacted protocols. End-to-end 5-fold CC-0% fine-tuning of ChemBERTa-2 (77M; 0.5746, p_CC = 0.066), single-NCT code-redacted PubMedBERT (110M; Δ = +0.0019 to +0.0289, p_CC = 0.218–0.851), and multimodal gated cross-attention (Δ = +0.0052 to +0.0299, p_CC = 0.354–0.789) yield 0 of 6 significant gains over four-feature genetics. Externally, HINT contains 18 corrupted placeholder SMILES (L-arginine mapped to 554 trials), and although TrialBench (2025) resolved that defect, 81.5%–94.8% of SMILES-bearing test trials still reuse exact training SMILES, with 0 of 12 foundation-model runs exceeding chance on unseen compounds. Across 824 redacted Phase II/III trials (0.0% sponsor, drug, placebo-masking, NCT, and code leaks) 1:1 matched for exact 0.5000 sponsor and phase balance (586 pre-cutoff 2019–2022 vs 238 post-cutoff 2025–2026) scored via unsaturated float64 log-odds, scaling to Qwen2.5-72B-Instruct yields significant pre-cutoff identity gain (Δ_id_PRE = +0.0902, p = 0.002), pre-to-post cutoff decline (0.6622 → 0.5706, Δ_cutoff = +0.0916, p = 0.028), and 2 × 2 Difference-in-Differences memorization (DiD = +0.0636, p = 0.042). On redacted post-cutoff trials, 7 of 8 LLMs—including Qwen2.5-14B (0.5163), 32B (0.5516), and 72B (0.5440, p = 0.238; novel unapproved 0.5166, p = 0.677)—are indistinguishable from chance (only zero-chain-of-thought DeepSeek-R1-32B reaches 0.5977, p = 0.008), while 14B–72B fall to 0.374–0.375 inside oncology (N = 58). Classical TF-IDF logistic regression (0.6426, p = 0.002; 0.5851, p = 0.096 without shared drugs, N = 158) outperforms 7 of 8 LLMs (+0.0986, p = 0.038 over 72B), and on post-2024 trial starts (StrictStart24+, N = 66, 0% pre-2024 starts), all 8 LLMs sit near chance (0.476–0.535, all p ≥ 0.63) whereas TF-IDF achieves 0.6823 (p = 0.020). Conversely, point-in-time human biology remains predictive: back-dated pre-Day-0 rare/Mendelian genetics (OR = 3.54–5.36, p_CC = 0.002 across 4/4 cohorts; tying fine-mapped genome-wide association locus-to-gene [GWAS L2G] scores in common non-enzyme-replacement, non-oncology diseases at 0.5882 vs 0.5887, p = 0.985), back-dated pre-Day-0 mechanism-of-action (MoA) directionality (0/10 discordant vs 41/164 [25.0%] concordant approvals, OR = 7.06, p_CC = 0.016, alongside 31.4% post-entry-only curation), and back-dated Cancer Gene Census (CGC) somatic drivers (22.9% vs 9.3%, AUROC = 0.6179, p_CC = 0.018) plus Day-0 biomarkers in single-target oncology (0.5855 → 0.6922, Δ = +0.1067, p_CC = 0.020; DepMap 24Q4 CRISPR = 0.4090). Two-Gate Portfolio Calibration shows that at Pure Day-0 First-in-Human entry (N = 456), four-feature genetics alone reaches 35.6% top-decile positive predictive value (PPV; 2.28× lift, Expected Calibration Error [ECE] = 0.0347), beating AX1 + Clean Design (28.9%) and RDKit (14.8%), whereas in mixed-stage triage (N = 1,356), AX1 + Clean Design reaches 48.9% (2.63×, ECE = 0.0195). Small-molecule LogP predicts modern 2000–2020 hepatotoxicity Black Box Warnings (0.7235, p_Bonf = 0.010) but does not generalize uniformly across TDC_dili (topological polar surface area [TPSA] = 0.6531, p = 0.002; LogP = 0.5181) or pre-2000 FDA approvals (Liver GTEx = 0.6890, p = 0.004; LogP = 0.4792). We release trial-mirage-bench (https://github.com/kosmamastalerz/trial-mirage-bench), an open MIT-licensed Python package with 12 automated tests and a SHA-256-locked prospective 2027–2029 holdout of 1,000 active Phase II/III trials (462b9df5d9845511...) accompanied by timestamped blind predictions from 9 models (16 LLM float64 log-odds columns and 1 fine-tuned PubMedBERT probability column, 0 NaNs).",
-      "authors": [
-        "Kosma Mastalerz",
-        "Karol Mastalerz",
-        "Aleksander Zawłocki"
-      ],
-      "author_count": 3,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25628333",
-      "url": "https://doi.org/10.5281/zenodo.25628333",
-      "type": "preprint",
-      "concepts": [
-        "Outcome (game theory)",
-        "Clinical trial",
-        "Medicine",
-        "Artificial intelligence",
-        "Censoring (clinical trials)",
-        "Computer science"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "benchmark",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
-    },
-    {
-      "id": "W7254546026",
-      "title": "BEYOND FINE-TUNING: EVALUATING PROMPTED CODE LLMS AGAINST CODEBERT FOR REALISTIC FUNCTION-LEVEL VULNERABILITY DETECTION",
-      "abstract": "While a fine-tuned code model may appear nearly infallible when evaluated on a specific benchmark, its performance can deteriorate significantly when subjected to a different dataset. CodeBERT-style classifiers, for instance, often achieve impressive scores on conventional function-level benchmarks; however, these metrics collapse once the evaluation rigor is heightened by data cleaning, duplicate removal, and the inclusion of temporally advanced test sets [9]. Conversely, instruction-tuned code large language models (LLMs) present an alternative paradigm: they can be queried in plain language to identify vulnerabilities within a function without relying on any labeled training data. The extent to which this approach remains robust under realistic evaluation conditions and holds up against properly fine-tuned baselines remains an unresolved question. To ensure methodological rigor, we employed a deliberately streamlined experimental design characterized by a singular task, a uniform input format, and a consistent set of evaluation metrics, thereby isolating the detection paradigm as the sole variable. Within this framework, a fine-tuned CodeBERT model was pitted against three open-weight code large language models—specifically Qwen2.5-Coder-7B-Instruct, DeepSeek-Coder-V2-Lite-Instruct, and Llama-3.1-8B-Instruct—across five cumulative prompting strategies: zero-shot, role-based, retrieved few-shot, chain-of-thought, and CWE-guided approaches. The assessment leveraged PrimeVul's chronological data split and its paired bug-versus-patch testing protocol, with BigVul serving as the conventional benchmark for comparison. In addition to the conventional metrics of F1, MCC, and recall evaluated at a 0.5% false-positive rate, we propose the Realism Retention Ratio (RRR). Defined as the proportion of a model's BigVul F1 performance that persists within the PrimeVul dataset, this single metric quantifies the extent to which a benchmark score reflects genuine capability rather than artifact. Our experimental results demonstrate that the optimal prompted large language model achieves an F1 score of X on the PrimeVul benchmark, surpassing the Y score attained by CodeBERT; however, neither approach reliably discriminates between vulnerable code and its corresponding patches, exhibiting patch classification (P-C) rates of A% and B%, respectively. We observe that while CWE-guided and chain-of-thought prompting strategies offer varying degrees of assistance, the prompted models inherently engage in a trade-off between precision and recall. To facilitate reproducibility and further investigation, we have made our custom prompts, inference scripts, and per-function predictions publicly available.",
-      "authors": [
-        "Haider Ali",
-        "Syed Zameer Abbas",
-        "Muhammad Zain Ul Abidin",
-        "Farah Yousuf",
-        "Zainab Arooj",
-        "Muhammad Haqan Ali Rai",
-        "Saif Ur Rehman",
-        "Shaheer ul Hassan Jaffery"
-      ],
-      "author_count": 8,
-      "venue": "International Journal of Advanced Research",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.84066/ijarv3i82026345",
-      "url": "https://doi.org/10.84066/ijarv3i82026345",
-      "type": "article",
-      "concepts": [
-        "Benchmark (surveying)",
-        "Computer science",
-        "Metric (unit)",
-        "Code (set theory)",
-        "Set (abstract data type)",
-        "Vulnerability (computing)"
-      ],
-      "topics": [
-        "evaluation"
-      ],
-      "matched_terms": [
-        "benchmark",
-        "language model"
-      ],
-      "score": 0.64,
-      "score_parts": {
-        "recency": 0.867,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "W7254181110",
@@ -1668,14 +1594,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.613,
+      "score": 0.588,
       "score_parts": {
-        "recency": 0.807,
+        "recency": 0.751,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "W7254299318",
@@ -1711,14 +1637,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.613,
+      "score": 0.588,
       "score_parts": {
-        "recency": 0.807,
+        "recency": 0.751,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "W7254303491",
@@ -1750,14 +1676,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.613,
+      "score": 0.588,
       "score_parts": {
-        "recency": 0.807,
+        "recency": 0.751,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "W7254324341",
@@ -1791,94 +1717,54 @@
         "augmented",
         "generation"
       ],
-      "score": 0.613,
+      "score": 0.588,
       "score_parts": {
-        "recency": 0.807,
+        "recency": 0.751,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 3
+      "age_days": 4
     },
     {
-      "id": "W7254353391",
-      "title": "SOLO-RAG: Separate Option-Level Rating over Retrieved Evidence for Multi-Criteria Decision Making",
-      "abstract": "SOLO-RAG (Separate Option-Level rating Over retrieved evidence) is a retrieval-augmented generation method for decisions among several options that have to satisfy weighted criteria. It retrieves the best passage for every option and criterion, rates each option in a separate large language model call using only its own evidence, and selects the option with the highest rating. The method needs no training or labels, and its decision does not depend on the listing order of the options. This archive provides the code and test set definitions needed to reproduce the experiments on patient–trial matching. It includes the solo_rag Python library, all prompts, the scripts for SOLO-RAG and the baseline methods, the model configurations, and the evaluation script. The test sets are provided as patient and trial identifiers. The TREC Clinical Trials and SIGIR 2016 collections and the original model weights are available from their distributors. The retrieval planner baseline requires the C-VoI RAG archive (https://doi.org/10.5281/zenodo.21414365). Installation and usage are described in README.md.",
+      "id": "W7254782003",
+      "title": "Beyond accuracy: a statistical framework for detecting hidden reasoning failures in large language models",
+      "abstract": "How much of the disagreement between answers to reworded problems comes from sampling variability? This methods study introduces a benchmark of 1,000 reasoning problems and 7,000 prompts, a Python package called flipaudit and an interactive browser-based auditor. Across 13,000 simulated benchmark runs, the study examines accuracy, sensitivity to wording, repeated-sample disagreement and calibration. In the steady profile, nominal 95% intervals for accuracy across six wordings covered the truth in 47.2% of runs when responses were treated as independent and 95.0% when problems were the sampling units. All reported results come from simulated models. No deployed language model was evaluated. Interactive tools and replication fileshttps://aderovick.github.io/beyond-accuracy/",
       "authors": [
-        "Kamran Younis",
-        "Tassadaq Hussain"
+        "Victor Odhiambo Adero"
       ],
-      "author_count": 2,
+      "author_count": 1,
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published": "2026-12-24",
+      "published": "2026-12-26",
       "cited_by": 0,
-      "doi": "https://doi.org/10.5281/zenodo.25608547",
-      "url": "https://doi.org/10.5281/zenodo.25608547",
-      "type": "software",
-      "concepts": [
-        "Computer science",
-        "Scripting language",
-        "Python (programming language)",
-        "Baseline (sea)",
-        "Information retrieval",
-        "Listing (finance)"
-      ],
-      "topics": [
-        "rag"
-      ],
-      "matched_terms": [
-        "retrieval",
-        "augmented",
-        "generation"
-      ],
-      "score": 0.613,
-      "score_parts": {
-        "recency": 0.807,
-        "citations": 0.0,
-        "topic_fit": 1.0
-      },
-      "is_new": false,
-      "age_days": 3
-    },
-    {
-      "id": "W7254354103",
-      "title": "Initial Survey of Evaluation Methods for Knowledge Graph RAGs",
-      "abstract": "Knowledge Graph Retrieval Augmented Generation (KG‐RAG) aims to improve the reliability of Large Language Models by grounding responses in structured knowledge. However, evaluating these systems is harder than evaluating traditional RAG, since it must assess not only retrieved content and generated text but also the correctness of graph‐based retrieval against the underlying ontology. This paper provides an initial survey of existing evaluation frameworks for KG‐RAG systems, covering three dimensions: (i) retrieval and reasoning, (ii) generation quality, and (iii) robustness under knowledge graph incompleteness. The contribution further identifies key open challenges in the literature, such as the lack of standardized benchmarks, instability of LLM‐as‐a‐judge evaluation methods, and the lack of user studies.",
-      "authors": [
-        "Chenxi Zhang",
-        "Nicola Carboni"
-      ],
-      "author_count": 2,
-      "venue": "Proceedings of the Association for Information Science and Technology",
-      "published": "2026-12-24",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.1002/pra2.70291",
-      "url": "https://doi.org/10.1002/pra2.70291",
+      "doi": "https://doi.org/10.5281/zenodo.25655798",
+      "url": "https://doi.org/10.5281/zenodo.25655798",
       "type": "article",
       "concepts": [
-        "Correctness",
         "Computer science",
-        "Evaluation methods",
-        "Graph",
-        "Knowledge graph",
-        "Robustness (evolution)"
+        "Benchmark (surveying)",
+        "Artificial intelligence",
+        "Python (programming language)",
+        "Machine learning",
+        "Sampling (signal processing)"
       ],
       "topics": [
-        "rag"
+        "calibration",
+        "evaluation"
       ],
       "matched_terms": [
-        "retrieval",
-        "augmented",
-        "generation"
+        "calibration",
+        "language model",
+        "benchmark"
       ],
-      "score": 0.613,
+      "score": 0.578,
       "score_parts": {
-        "recency": 0.807,
+        "recency": 0.867,
         "citations": 0.0,
-        "topic_fit": 1.0
+        "topic_fit": 0.75
       },
       "is_new": false,
-      "age_days": 3
+      "age_days": 2
     },
     {
       "id": "W7254790602",
@@ -1901,46 +1787,6 @@
         "Computer science",
         "Machine learning",
         "Bridging (networking)"
-      ],
-      "topics": [
-        "calibration",
-        "evaluation"
-      ],
-      "matched_terms": [
-        "calibration",
-        "transformer",
-        "benchmark"
-      ],
-      "score": 0.606,
-      "score_parts": {
-        "recency": 0.931,
-        "citations": 0.0,
-        "topic_fit": 0.75
-      },
-      "is_new": true,
-      "age_days": 1
-    },
-    {
-      "id": "W7254432734",
-      "title": "ARTIFICIAL INTELLIGENCE AS A COMPUTATIONAL PARADIGM FOR FUNDAMENTAL SCIENCE",
-      "abstract": "Artificial intelligence is now used across fundamental science: for numerical simulation, property prediction, inverse design and the generation of candidate scientific objects. A model that predicts well, however, is not necessarily physically correct, and its results may be hard to explain or reproduce. In this work, we compared twenty-five studies published in recent years that focus on the application of artificial intelligence (AI) in fields such as mathematical modeling, physics, chemistry, materials science, and geography. Each study was analyzed based on the type of scientific task, the class of model, its role within the research cycle, the validation method, and the limitations identified by the authors themselves. Five levels of AI integration were identified: analytical, predictive, surrogate-modelling, generative and autonomous research. Neural operators and physics-informed networks speed up the solution of differential equations. Graph neural networks and transformers predict molecular and material properties, diffusion models support inverse materials design, and weather foundation models deliver global forecasts in a fraction of the time a numerical model needs. In all the domains we examined, the most reliable systems combined domain constraints, curated data, uncertainty estimates and external validation, whether experimental or numerical. Purely data-driven models stay vulnerable to distribution shift and spurious correlations, and they can return physically impossible results. AI does not replace scientific theory. It works best as one component of a hybrid research architecture that links data, domain laws, simulation, experiment and expert interpretation. The proposed five-level model separates routine data processing from systems that take part in hypothesis formation and closed-loop experimentation. Benchmark protocols are still needed for out-of-distribution testing, uncertainty calibration, energy and computing costs, reproducibility and human oversight. The framework may help universities and laboratories plan and assess their own AI-enabled research infrastructure.",
-      "authors": [
-        "G. Mizamova"
-      ],
-      "author_count": 1,
-      "venue": "Journal of Intelligent Digital Systems",
-      "published": "2026-12-25",
-      "cited_by": 0,
-      "doi": "https://doi.org/10.52578/3135-0771-2026-4-27-35",
-      "url": "https://doi.org/10.52578/3135-0771-2026-4-27-35",
-      "type": "article",
-      "concepts": [
-        "Computer science",
-        "Artificial intelligence",
-        "Spurious relationship",
-        "Artificial neural network",
-        "Machine learning",
-        "Artificial Intelligence System"
       ],
       "topics": [
         "calibration",
@@ -1991,14 +1837,14 @@
         "subword",
         "tokenization"
       ],
-      "score": 0.504,
+      "score": 0.487,
       "score_parts": {
-        "recency": 0.565,
+        "recency": 0.526,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 8
+      "age_days": 9
     },
     {
       "id": "W7252845923",
@@ -2029,14 +1875,14 @@
         "subword",
         "tokenisation"
       ],
-      "score": 0.487,
+      "score": 0.47,
       "score_parts": {
-        "recency": 0.526,
+        "recency": 0.49,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 9
+      "age_days": 10
     }
   ]
 }

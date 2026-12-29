@@ -16,13 +16,13 @@
       "id": "calibration",
       "label": "Calibration and uncertainty",
       "query": "model calibration uncertainty",
-      "count": 17
+      "count": 16
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
       "query": "language model evaluation benchmark",
-      "count": 19
+      "count": 20
     }
   ]
 }

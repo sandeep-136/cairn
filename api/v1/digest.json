@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T10:19:07+00:00",
+  "generated_at": "2026-12-29T09:58:19+00:00",
   "totals": {
-    "items": 47,
-    "new": 23,
+    "items": 48,
+    "new": 37,
     "topics": 4
   },
   "per_topic": [
@@ -10,22 +10,22 @@
       "id": "rag",
       "label": "Retrieval-augmented generation",
       "count": 12,
-      "new_count": 1,
+      "new_count": 6,
       "top": [
         {
-          "id": "W7254853247",
-          "title": "AI-Native Content Management Systems: From Rules-Based Personalization to Predictive, Prescriptive, and Agentic Orchestration",
+          "id": "W7254865338",
+          "title": "ADAPTIVE WEIGHTED RECIPROCAL RANK FUSION FOR RETRIEVAL-AUGMENTED THAI PEDIATRIC ORAL HEALTHCARE QUESTION ANSWERING",
           "score": 0.669
         },
         {
-          "id": "W7254775668",
-          "title": "Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug Repurposing",
-          "score": 0.64
+          "id": "W7254868101",
+          "title": "SDM-XAI-RAG: A hybrid retrieval-augmented platform for natural language explanations of species distribution models",
+          "score": 0.669
         },
         {
-          "id": "W7254781798",
-          "title": "A Systematic Evaluation of Hybrid Retrieval Strategies for Retrieval‐Augmented Medical Question Answering",
-          "score": 0.64
+          "id": "W7254872040",
+          "title": "Knowledge Graph Large Models: A Graph-Native Paradigm in Which the Knowledge Graph Itself Becomes the Model",
+          "score": 0.669
         }
       ]
     },
@@ -38,34 +38,34 @@
         {
           "id": "W7253877714",
           "title": "Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting",
-          "score": 0.487
+          "score": 0.47
         },
         {
           "id": "W7252845923",
           "title": "How Language Models Work: A Multi-Register Investigation",
-          "score": 0.47
+          "score": 0.455
         }
       ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 17,
-      "new_count": 11,
+      "count": 16,
+      "new_count": 14,
       "top": [
         {
-          "id": "W7254794991",
-          "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
+          "id": "W7254860424",
+          "title": "Machine learning-enhanced hyperspectral imaging for quality assessment of food-medicine homology raw materials: from functional constituent quantification to bioactivity prediction",
           "score": 0.669
         },
         {
-          "id": "W7254828635",
-          "title": "MindHealth Analytics",
+          "id": "W7254867842",
+          "title": "CAGE: Conformal-Anchored Gated Evidence Fusion for Reliable Multimodal Decision-Making under Modality Corruption A Reproducible Study of Test-Time Modality Reliability and Its Alignment with the UN Sustainable Development Goals",
           "score": 0.669
         },
         {
-          "id": "W7254836246",
-          "title": "CNNs, GNNs, Transformers, and Hybrid Models for Uncertainty-Aware Skin Lesion Analysis: A Structured Review",
+          "id": "W7254874830",
+          "title": "Fine-tuning a released System One decision model versus plain LoRA fine-tuning for selective automation of clinical text classification: a retrospective study",
           "score": 0.669
         }
       ]
@@ -73,22 +73,22 @@
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 19,
-      "new_count": 11,
+      "count": 20,
+      "new_count": 19,
       "top": [
         {
-          "id": "W4385645262",
-          "title": "A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",
-          "score": 0.94
+          "id": "W7225080657",
+          "title": "L3DM: An open-source large 3D multi-modality model on MindSpore with text−geometry alignment",
+          "score": 0.669
         },
         {
-          "id": "W7254781023",
-          "title": "Machine learning for pragmatic annotation: comparing supervised and pre-trained models in speech act tagging",
-          "score": 0.7
+          "id": "W7254865474",
+          "title": "A locally deployed LLM-guided tool for evaluating metabolic engineering difficulty in Corynebacterium glutamicum",
+          "score": 0.669
         },
         {
-          "id": "W7254840345",
-          "title": "Federated Mixture‐of‐Experts and Large Language Models for Medical AI: A Survey",
+          "id": "W7254867000",
+          "title": "XCMFD- Explainable Dual-Branch Vision Transformer Framework with ELA for Copy-Move Forgery Detection using Focal Loss",
           "score": 0.669
         }
       ]

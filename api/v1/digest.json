@@ -1,84 +1,90 @@
 {
-  "generated_at": "2026-12-31T09:49:40+00:00",
+  "generated_at": "2027-01-01T10:10:28+00:00",
   "totals": {
-    "items": 31,
-    "new": 29,
+    "items": 32,
+    "new": 30,
     "topics": 4
   },
   "per_topic": [
     {
       "id": "rag",
       "label": "Retrieval-augmented generation",
-      "count": 8,
-      "new_count": 6,
+      "count": 11,
+      "new_count": 9,
       "top": [
         {
-          "id": "W7114796852",
-          "title": "An agentic AI system for multi-framework communication coding",
-          "score": 0.722
+          "id": "W7233776275",
+          "title": "Agent-Driven Threat Detection Framework for Power Grid Edge Traffic",
+          "score": 0.7
         },
         {
-          "id": "W7125114321",
-          "title": "AI co-scientist for knowledge synthesis in medical contexts: a proof of concept",
-          "score": 0.722
+          "id": "W7237237558",
+          "title": "BioRE-KG: Retrieval-Augmented Biomedical Relation Extraction via Knowledge Graph-Guided Multi-Hop Evidence Retrieval",
+          "score": 0.7
         },
         {
-          "id": "W7236584860",
-          "title": "Automated data to model transformation for constraint programming with AI",
-          "score": 0.722
+          "id": "W7238838517",
+          "title": "LLM-XAI-SDP: Trustworthy Large Language Model-Driven Explainable Software Defect Prediction with Retrieval-Augmented Knowledge Grounding and Multi-Granularity Attribution",
+          "score": 0.7
         }
       ]
     },
     {
       "id": "tokenisation",
       "label": "Tokenisation",
-      "count": 0,
-      "new_count": 0,
-      "top": []
+      "count": 1,
+      "new_count": 1,
+      "top": [
+        {
+          "id": "W7255436481",
+          "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+          "score": 0.669
+        }
+      ]
     },
     {
       "id": "calibration",
       "label": "Calibration and uncertainty",
-      "count": 14,
-      "new_count": 14,
+      "count": 12,
+      "new_count": 12,
       "top": [
         {
-          "id": "W7106672453",
-          "title": "When active learning fails, uncalibrated out of distribution uncertainty quantification might be the problem",
-          "score": 0.828
+          "id": "W7252598013",
+          "title": "A Mathematical Review of Statistical Evaluation, Reliability, and Risk in LLM-Based Software Engineering Agents",
+          "score": 0.753
         },
         {
-          "id": "W7151885866",
-          "title": "A multi-stage validation framework for trustworthy large-scale clinical information extraction using large language models",
-          "score": 0.806
+          "id": "W7238838517",
+          "title": "LLM-XAI-SDP: Trustworthy Large Language Model-Driven Explainable Software Defect Prediction with Retrieval-Augmented Knowledge Grounding and Multi-Granularity Attribution",
+          "score": 0.7
         },
         {
-          "id": "W7143480647",
-          "title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
-          "score": 0.775
+          "id": "W7242088048",
+          "title": "MIAD-DiffRec: Multi-Interest Adaptive Denoising Diffusion for Sequential Recommendation",
+          "score": 0.7
         }
       ]
     },
     {
       "id": "evaluation",
       "label": "Evaluation and benchmarks",
-      "count": 13,
-      "new_count": 13,
+      "count": 9,
+      "new_count": 9,
       "top": [
         {
-          "id": "W4416554896",
-          "title": "MultiSHAP: a Shapley-based framework for explaining cross-modal interactions in multimodal AI models",
-          "score": 0.881
+          "id": "W7160838422",
+          "title": "LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments",
+          "score": 0.859
         },
         {
-          "id": "W7252362323",
-          "title": "A Survey on Hallucination Detection and Mitigation in Large Language Models",
-          "score": 0.7
+          "id": "W7155099415",
+          "title": "Project Prometheus: Bridging the Intent Gap in Agentic Program Repair via Reverse-Engineered Executable Specifications",
+          "score": 0.806
         },
         {
-          "id": "W7252542935",
-          "title": "Fact-Grounded Generative AI Resume Engineering with Hybrid Job-Description Matching and Layout-Aware PDF Synthesis",
-          "score": 0.7
+          "id": "W7169881729",
+          "title": "A Hybrid Deep Learning Framework Based on ResNet and Vision Transformer for Pneumonia Detection from Chest X-ray Images",
+          "score": 0.753
         }
       ]
     }

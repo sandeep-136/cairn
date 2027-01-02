@@ -33,14 +33,14 @@
         "evaluation",
         "llm"
       ],
-      "score": 0.859,
+      "score": 0.828,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.529,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7155099415",
@@ -72,14 +72,14 @@
         "benchmark",
         "agent"
       ],
-      "score": 0.806,
+      "score": 0.775,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.353,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7252598013",
@@ -111,14 +111,14 @@
         "conformal",
         "language model"
       ],
-      "score": 0.753,
+      "score": 0.722,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.176,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7169881729",
@@ -149,14 +149,14 @@
         "benchmark",
         "transformer"
       ],
-      "score": 0.753,
+      "score": 0.722,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.176,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7236998189",
@@ -192,14 +192,14 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.753,
+      "score": 0.722,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.176,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7225810859",
@@ -232,14 +232,14 @@
         "benchmark",
         "language model"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7233776275",
@@ -278,14 +278,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7237237558",
@@ -319,14 +319,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7238838517",
@@ -364,14 +364,14 @@
         "calibrated",
         "language model"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242088048",
@@ -403,14 +403,14 @@
         "uncertainty",
         "classifier"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242283573",
@@ -443,14 +443,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242374154",
@@ -487,14 +487,14 @@
         "calibrated",
         "prediction"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7255400251",
@@ -530,14 +530,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7217279190",
@@ -571,14 +571,14 @@
         "calibrated",
         "neural"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7226020358",
@@ -610,14 +610,14 @@
         "calibrated",
         "classifier"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7240214195",
@@ -650,14 +650,14 @@
         "calibration",
         "classifier"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242006414",
@@ -690,14 +690,14 @@
         "calibrated",
         "transformer"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242499968",
@@ -733,14 +733,14 @@
         "calibration",
         "transformer"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7250238009",
@@ -778,14 +778,14 @@
         "uncertainty",
         "neural"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7252430031",
@@ -817,14 +817,14 @@
         "uncertainty",
         "prediction"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7255070986",
@@ -855,14 +855,14 @@
         "calibration",
         "neural"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7214888013",
@@ -895,14 +895,14 @@
         "evaluation",
         "transformer"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7214970163",
@@ -937,14 +937,14 @@
         "benchmark",
         "transformer"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7224128722",
@@ -981,14 +981,14 @@
         "benchmark",
         "transformer"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7233881873",
@@ -1020,14 +1020,14 @@
         "evaluation",
         "language model"
       ],
-      "score": 0.7,
+      "score": 0.669,
       "score_parts": {
-        "recency": 1.0,
+        "recency": 0.931,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 0
+      "is_new": false,
+      "age_days": 1
     },
     {
       "id": "W7242143059",
@@ -1062,14 +1062,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7252362323",
@@ -1101,14 +1101,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "W7254009149",
@@ -1141,14 +1141,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
       "is_new": false,
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "W7255366884",
@@ -1180,14 +1180,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7255392610",
@@ -1223,14 +1223,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7255435963",
@@ -1265,14 +1265,14 @@
         "augmented",
         "generation"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     },
     {
       "id": "W7255436481",
@@ -1305,14 +1305,14 @@
         "subword",
         "tokenizer"
       ],
-      "score": 0.669,
+      "score": 0.64,
       "score_parts": {
-        "recency": 0.931,
+        "recency": 0.867,
         "citations": 0.0,
         "topic_fit": 1.0
       },
-      "is_new": true,
-      "age_days": 1
+      "is_new": false,
+      "age_days": 2
     }
   ]
 }
